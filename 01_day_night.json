@@ -1,0 +1,2550 @@
+{
+  "adhkar": [
+    {
+      "id": 1001,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾ [البقرة: 255]",
+      "transliteration": "A'udhu billahi minash-shaytanir-rajim. Allahu la ilaha illa Huwal-Hayyul-Qayyum, la ta'khudhuhu sinatun wa la nawm, lahu ma fis-samawati wa ma fil-ard, man dhal-ladhi yashfa'u 'indahu illa bi-idhnih, ya'lamu ma bayna aydihim wa ma khalfahum, wa la yuhituna bi-shay'in min 'ilmihi illa bima sha', wasi'a Kursiyyuhus-samawati wal-ard, wa la ya'uduhu hifdhuhuma, wa Huwal-'Aliyyul-'Adhim.",
+      "meaning": {
+        "en": "I seek refuge in Allah from the accursed Satan. Allah — there is no deity worthy of worship except Him, the Ever-Living, the All-Sustaining. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great. (Surah Al-Baqarah 2:255)"
+      },
+      "source": {
+        "ar": "سورة البقرة (آية 255) — رواه النسائي في عمل اليوم والليلة (960) والسنن الكبرى (10795) والطبراني؛ جَوّد إسناده المنذري وصححه الألباني بشواهده في صحيح الترغيب (662)، وأورده ابن القيم في الوابل الصيب",
+        "en": "Surah Al-Baqarah (2:255) — An-Nasa'i in 'Amal al-Yawm wal-Laylah (960) & Al-Kubra (10795), At-Tabarani; graded Jayyid by Al-Mundhiri and Sahih via corroborating routes by Al-Albani (Sahih at-Targhib 662)"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يُصبح أُجير من الجن حتى يُمسي.",
+        "en": "Whoever recites it in the morning is protected from the jinn until evening."
+      }
+    },
+    {
+      "id": 1002,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ هُوَ اللَّهُ أَحَدٌ (1) اللَّهُ الصَّمَدُ (2) لَمْ يَلِدْ وَلَمْ يُولَدْ (3) وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ (4)﴾ [الإخلاص: 1-4]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul Huwallahu Ahad, Allahus-Samad, lam yalid wa lam yulad, wa lam yakun lahu kufuwan ahad.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent. (Surah Al-Ikhlas 112:1-4)"
+      },
+      "source": {
+        "ar": "سورة الإخلاص — رواه أبو داود (5082)، والترمذي (3575) وقال: حسن صحيح، والنسائي (5428)، وأورده ابن القيم في زاد المعاد",
+        "en": "Surah Al-Ikhlas — Abu Dawud (5082), At-Tirmidhi (3575 - Hasan Sahih), An-Nasa'i (5428), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "تعدل ثلث القرآن، ومَن قرأها مع المعوذتين ثلاث مرات حين يصبح كفته من كل شيء.",
+        "en": "Equals one-third of the Quran; reciting it with Al-Mu'awwidhatayn three times in the morning suffices against everything."
+      }
+    },
+    {
+      "id": 1003,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1) مِن شَرِّ مَا خَلَقَ (2) وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ (3) وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (4) وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ (5)﴾ [الفلق: 1-5]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul a'udhu bi-Rabbil-falaq, min sharri ma khalaq, wa min sharri ghasiqin idha waqab, wa min sharrin-naffathati fil-'uqad, wa min sharri hasidin idha hasad.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: I seek refuge in the Lord of daybreak, from the evil of that which He created, and from the evil of darkness when it settles, and from the evil of the blowers in knots, and from the evil of an envier when he envies. (Surah Al-Falaq 113:1-5)"
+      },
+      "source": {
+        "ar": "سورة الفلق — رواه أبو داود (5082)، والترمذي (3575) وقال: حسن صحيح، والنسائي (5428)، وأورده ابن القيم في زاد المعاد",
+        "en": "Surah Al-Falaq — Abu Dawud (5082), At-Tirmidhi (3575 - Hasan Sahih), An-Nasa'i (5428), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "مَن قرأها مع الإخلاص والناس ثلاث مرات حين يصبح كفته من كل شيء وحفظته من السحر والحسد والشرور.",
+        "en": "Reciting it with Al-Ikhlas and An-Nas three times in the morning protects from magic, envy, and all harm."
+      }
+    },
+    {
+      "id": 1004,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ (1) مَلِكِ النَّاسِ (2) إِلَٰهِ النَّاسِ (3) مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (4) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (5) مِنَ الْجِنَّةِ وَالنَّاسِ (6)﴾ [الناس: 1-6]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul a'udhu bi-Rabbin-nas, Malikin-nas, Ilahin-nas, min sharril-waswasil-khannas, alladhi yuwaswisu fi sudurin-nas, minal-jinnati wan-nas.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer who whispers into the breasts of mankind, from among the jinn and mankind. (Surah An-Nas 114:1-6)"
+      },
+      "source": {
+        "ar": "سورة الناس — رواه أبو داود (5082)، والترمذي (3575) وقال: حسن صحيح، والنسائي (5428)، وأورده ابن القيم في زاد المعاد",
+        "en": "Surah An-Nas — Abu Dawud (5082), At-Tirmidhi (3575 - Hasan Sahih), An-Nasa'i (5428), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "حصن حصين من وساوس الشيطان من الجن والإنس؛ مَن قرأ المعوذات ثلاثاً صباحاً كفته من كل شيء.",
+        "en": "A strong fortress against whispers of devils from jinn and mankind; reciting the three Surahs thrice in the morning suffices against all harm."
+      }
+    },
+    {
+      "id": 1005,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ.",
+      "transliteration": "Asbahna wa asbahal-mulku lillah, walhamdu lillah, la ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir. Rabbi as'aluka khayra ma fi hadhal-yawmi wa khayra ma ba'dah, wa a'udhu bika min sharri ma fi hadhal-yawmi wa sharri ma ba'dah. Rabbi a'udhu bika minal-kasali wa su'il-kibar, Rabbi a'udhu bika min 'adhabin fin-nari wa 'adhabin fil-qabr.",
+      "meaning": {
+        "en": "We have reached the morning and at this very time all sovereignty belongs to Allah, and all praise is for Allah. None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent. My Lord, I ask You for the good of this day and the good of what follows it, and I seek refuge in You from the evil of this day and the evil of what follows it. My Lord, I seek refuge in You from laziness and senility. My Lord, I seek refuge in You from torment in the Fire and torment in the grave."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2723)",
+        "en": "Sahih Muslim (2723)"
+      },
+      "virtue": {
+        "ar": "تحصيل خير اليوم ودفع شره، والنجاة من آفات الدنيا وعذاب القبر والنار.",
+        "en": "Attaining the goodness of the day, warding off its evil, and seeking refuge from worldly trials and torment of the grave and Fire."
+      }
+    },
+    {
+      "id": 1006,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ.",
+      "transliteration": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nushur.",
+      "meaning": {
+        "en": "O Allah, by Your leave we have reached the morning and by Your leave we have reached the evening, by Your leave we live and die, and unto You is our resurrection."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5068)، والترمذي (3391)، وابن ماجه (3868)، والنسائي في عمل اليوم والليلة (551)، وصححه الألباني، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5068), At-Tirmidhi (3391), Ibn Majah (3868), An-Nasa'i in 'Amal al-Yawm wal-Laylah (551) (Sahih), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "إقرار العبد بافتقاره التام لله في حياته وموته وبعثه.",
+        "en": "Affirming the servant's complete dependence on Allah in life, death, and resurrection."
+      }
+    },
+    {
+      "id": 1007,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
+      "transliteration": "Allahumma Anta Rabbi la ilaha illa Ant, khalaqtani wa ana 'abduk, wa ana 'ala 'ahdika wa wa'dika mastata't, a'udhu bika min sharri ma sana't, abu'u laka bi-ni'matika 'alayya, wa abu'u laka bi-dhanbi faghfir li, fa-innahu la yaghfirudh-dhunuba illa Ant.",
+      "meaning": {
+        "en": "O Allah, You are my Lord, none has the right to be worshipped except You. You created me and I am Your servant, and I abide to Your covenant and promise as best I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favor upon me, and I acknowledge my sin, so forgive me, for verily none can forgive sins except You."
+      },
+      "source": {
+        "ar": "رواه البخاري في صحيحه (6306)",
+        "en": "Sahih al-Bukhari (6306)"
+      },
+      "virtue": {
+        "ar": "سيد الاستغفار؛ مَن قالها من النهار موقناً بها فمات من يومه قبل أن يُمسي فهو من أهل الجنة.",
+        "en": "The Master Supplication for Forgiveness; whoever says it during the day with firm conviction and dies before evening enters Paradise."
+      }
+    },
+    {
+      "id": 1008,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 4,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ.",
+      "transliteration": "Allahumma inni asbahtu ush-hiduka, wa ush-hidu hamalata 'arshik, wa mala'ikatak, wa jami'a khalqik, annaka Antallahu la ilaha illa Anta wahdaka la sharika lak, wa anna Muhammadan 'abduka wa rasuluk.",
+      "meaning": {
+        "en": "O Allah, I have reached the morning calling upon You, the bearers of Your Throne, Your angels, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You alone without partner, and that Muhammad is Your servant and Messenger."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5069)، والبخاري في الأدب المفرد (1201)، وحسّنه ابن حجر في نتائج الأفكار (2/371) وابن القيم في زاد المعاد وابن باز",
+        "en": "Abu Dawud (5069), Al-Bukhari in Al-Adab al-Mufrad (1201) (graded Hasan by Ibn Hajar, Ibn al-Qayyim & Ibn Baz)"
+      },
+      "virtue": {
+        "ar": "مَن قالها مرة أعتق الله ربعه من النار، ومَن قالها أربع مرات أعتقه الله كله من النار.",
+        "en": "Whoever says it once, Allah frees a quarter of him from the Fire; whoever says it four times, Allah frees him entirely from the Fire."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: اختلف الحفاظ في وصله ووقفه؛ فحسّنه مرفوعاً ابن حجر وابن القيم وابن باز، وضعّفه مرفوعاً الألباني في الضعيفة (1041)، والعمل به في فضائل الذكر واسع عند من حسّن إسناده.",
+        "en": "Verification note: Graded Hasan by Ibn Hajar, Ibn al-Qayyim, and Ibn Baz, though Al-Albani weakened its elevated chain."
+      }
+    },
+    {
+      "id": 1009,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ، فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ.",
+      "transliteration": "Allahumma ma asbaha bi min ni'matin aw bi-ahadin min khalqik, fa-minka wahdaka la sharika lak, falakal-hamdu wa lakash-shukr.",
+      "meaning": {
+        "en": "O Allah, whatever blessing has been received by me or any of Your creation this morning is from You alone, without partner; so to You belongs all praise and to You belongs all thanks."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5073)، والنسائي في عمل اليوم والليلة (7)، وابن حبان (861)، وحسّنه ابن حجر في نتائج الأفكار (2/378) وابن باز، وأورده ابن تيمية في الكلم الطيب وابن القيم في زاد المعاد",
+        "en": "Abu Dawud (5073), An-Nasa'i in 'Amal al-Yawm wal-Laylah (7), Ibn Hibban (861) (graded Hasan by Ibn Hajar & Ibn Baz)"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يصبح فقد أدّى شكر يومه.",
+        "en": "Whoever says it in the morning has fulfilled his obligation of gratitude for that day."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: هذا الذكر الحسن يُغني عن الحديث المشتهر الضعيف: «اللهم إني أصبحت منك في نعمة وعافية وستر فأتم نعمتك علي...» الذي رواه ابن السني وضعّفه النووي وابن حجر والألباني.",
+        "en": "Verification note: This authentic remembrance suffices over the widespread weak narration 'Allahumma inni asbahtu minka fi ni'matin wa 'afiyatin wa sitr...' (weakened by An-Nawawi, Ibn Hajar, and Al-Albani)."
+      }
+    },
+    {
+      "id": 1010,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ.",
+      "transliteration": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi basari, la ilaha illa Ant. Allahumma inni a'udhu bika minal-kufri wal-faqr, wa a'udhu bika min 'adhabil-qabr, la ilaha illa Ant.",
+      "meaning": {
+        "en": "O Allah, grant me health in my body; O Allah, grant me health in my hearing; O Allah, grant me health in my sight. None has the right to be worshipped except You. O Allah, I seek refuge in You from disbelief and poverty, and I seek refuge in You from the torment of the grave. None has the right to be worshipped except You."
+      },
+      "source": {
+        "ar": "رواه أحمد (20430)، وأبو داود (5090)، والبخاري في الأدب المفرد (701)، والنسائي في عمل اليوم والليلة (22)، وحسّن إسناده ابن باز والألباني",
+        "en": "Ahmad (20430), Abu Dawud (5090), Al-Bukhari in Al-Adab al-Mufrad (701), An-Nasa'i in 'Amal al-Yawm wal-Laylah (22) (Hasan per Ibn Baz & Al-Albani)"
+      },
+      "virtue": {
+        "ar": "حفظ الجوارح والحواس، والوقاية من الكفر والفقر وعذاب القبر.",
+        "en": "Preservation of physical health and senses, and protection from disbelief, poverty, and torment of the grave."
+      }
+    },
+    {
+      "id": 1011,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "athar",
+      "authenticity": {
+        "ar": "أثر صحيح",
+        "en": "Authentic Report"
+      },
+      "frequency_code": "repeated",
+      "count": 7,
+      "arabic_text": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.",
+      "transliteration": "Hasbiyallahu la ilaha illa Huwa 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Adhim.",
+      "meaning": {
+        "en": "Allah is sufficient for me; there is no deity except Him. Upon Him I have relied, and He is the Lord of the Great Throne."
+      },
+      "source": {
+        "ar": "رواه أبو داود موقوفاً على أبي الدرداء رضي الله عنه (5081)، وصحح إسناده موقوفاً الأرناؤوط وقال إن له حكم الرفع",
+        "en": "Abu Dawud (5081) narrated as Mawquf from Abu ad-Darda'; authenticated as Mawquf with the ruling of Marfu' by Al-Arna'ut"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يصبح وحين يمسي سبع مرات كفاه الله ما أهمّه من أمر الدنيا والآخرة.",
+        "en": "Whoever says it seven times in the morning and evening, Allah will suffice him against whatever concerns him in this world and the Hereafter."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: صحّح إسنادَه موقوفاً على أبي الدرداء الأرناؤوطُ وقال له حكم الرفع، بينما ضعّفه مرفوعاً وموقوفاً الألباني في السلسلة الضعيفة (5287) وجمعٌ من نقاد الحديث لعلة في إسناده؛ والآية نفسها من سورة التوبة (129) ثابتة في القرآن الكريم.",
+        "en": "Verification note: Graded authentic as Mawquf with the ruling of Marfu' by Al-Arna'ut, while Al-Albani (As-Silsilah ad-Da'ifah 5287) and several Hadith critics weakened both its Marfu' and Mawquf chains; the verse itself is from Surah At-Tawbah (9:129)."
+      }
+    },
+    {
+      "id": 1012,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي.",
+      "transliteration": "Allahumma inni as'alukal-'afwa wal-'afiyata fid-dunya wal-akhirah. Allahumma inni as'alukal-'afwa wal-'afiyata fi dini wa dunyaya wa ahli wa mali. Allahummastur 'awrati wa amin raw'ati. Allahummahfadhni min bayni yadayya, wa min khalfi, wa 'an yamini, wa 'an shimali, wa min fawqi, wa a'udhu bi-'adhamatika an ughtala min tahti.",
+      "meaning": {
+        "en": "O Allah, I ask You for pardon and well-being in this life and the next. O Allah, I ask You for pardon and well-being in my religion, my worldly affairs, my family, and my wealth. O Allah, conceal my faults and calm my fears. O Allah, guard me from in front of me, behind me, on my right, on my left, and from above me, and I seek refuge in Your greatness from being destroyed from beneath me."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5074)، وابن ماجه (3871)، وأحمد (4785)، وابن حبان (961)، والحاكم (1902) وصححه ووافقه الذهبي والألباني، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5074), Ibn Majah (3871), Ahmad (4785), Ibn Hibban (961), Al-Hakim (1902 - Sahih), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "لم يكن النبي ﷺ يدع هؤلاء الدعوات حين يمسي وحين يصبح؛ لحفظ الدين والأهل والمال والنفس من كل جهة.",
+        "en": "The Prophet ﷺ never abandoned these supplications in the morning and evening for comprehensive protection."
+      }
+    },
+    {
+      "id": 1013,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
+      "transliteration": "Allahumma 'Alimal-ghaybi wash-shahadah, Fatiras-samawati wal-ard, Rabba kulli shay'in wa malikah, ash-hadu an la ilaha illa Ant, a'udhu bika min sharri nafsi, wa min sharrish-shaytani wa shirkih, wa an aqtarifa 'ala nafsi su'an aw ajurrahu ila muslim.",
+      "meaning": {
+        "en": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped except You. I seek refuge in You from the evil of my own soul and from the evil of Satan and his polytheism, and from bringing evil upon myself or dragging it upon any Muslim."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5067)، والترمذي (3392 و3529)، وأحمد (51)، والبخاري في الأدب المفرد (1202)، وصححه الألباني، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5067), At-Tirmidhi (3392, 3529), Ahmad (51), Al-Adab al-Mufrad (1202) (Sahih), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "وصية النبي ﷺ لأبي بكر الصديق رضي الله عنه ليقوله إذا أصبح وإذا أمسى؛ للعصمة من شر النفس ووساوس الشيطان وظلم الخلق.",
+        "en": "Advised by the Prophet ﷺ to Abu Bakr as-Siddiq (may Allah be pleased with him) to be said morning and evening."
+      }
+    },
+    {
+      "id": 1014,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.",
+      "transliteration": "Bismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.",
+      "meaning": {
+        "en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5088)، والترمذي (3388) وقال: حسن صحيح غريب، وابن ماجه (3869)، وابن حبان (852)، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5088), At-Tirmidhi (3388 - Hasan Sahih), Ibn Majah (3869), Ibn Hibban (852), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "مَن قالها ثلاث مرات لم يضره شيء، ولم تُصبه فجأة بلاء حتى يُمسي.",
+        "en": "Whoever says it three times will not be harmed by anything, nor struck by sudden affliction until evening."
+      }
+    },
+    {
+      "id": 1015,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
+      "transliteration": "A'udhu bi-kalimatillahit-tammati min sharri ma khalaq.",
+      "meaning": {
+        "en": "I seek refuge in the perfect words of Allah from the evil of what He has created."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2708 و2709)، والترمذي (3604)، وذكره جمع من أهل العلم في أذكار التحصين طرفي النهار",
+        "en": "Sahih Muslim (2708, 2709), At-Tirmidhi (3604)"
+      },
+      "virtue": {
+        "ar": "حصن من لدغ الهوام ومن شر كل ذي شر خلقه الله؛ من قالها لم يضره شيء.",
+        "en": "A fortress against venomous stings and the evil of all created things; whoever says it will not be harmed."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: ثبت النص الصريح بتكرارها ثلاث مرات في المساء عند مسلم (2709) وعند نزول منزل، وألحق جمع من أهل العلم الصباح بالمساء عموماً للتحصين.",
+        "en": "Verification note: Explicitly authentically reported thrice in the evening (Sahih Muslim 2709) and upon stopping at a place; scholars also include it in general morning protection."
+      }
+    },
+    {
+      "id": 1016,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا.",
+      "transliteration": "Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin sallallahu 'alayhi wa sallama nabiyya.",
+      "meaning": {
+        "en": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad ﷺ as my Prophet."
+      },
+      "source": {
+        "ar": "رواه أحمد (18967)، وأبو داود (5072)، والترمذي (3389)، وابن ماجه (3870)، والنسائي في عمل اليوم والليلة (4)، وحسّنه ابن حجر في نتائج الأفكار (2/389) وابن القيم في زاد المعاد وابن باز؛ وثبت مطلقاً في صحيح مسلم (386)",
+        "en": "Ahmad (18967), Abu Dawud (5072), At-Tirmidhi (3389), Ibn Majah (3870) (graded Hasan by Ibn Hajar, Ibn al-Qayyim & Ibn Baz); base in Sahih Muslim (386)"
+      },
+      "virtue": {
+        "ar": "مَن قالها ثلاثاً حين يصبح كان حقاً على الله أن يُرضيه يوم القيامة.",
+        "en": "Whoever says it three times in the morning, it becomes a right upon Allah to please him on the Day of Resurrection."
+      }
+    },
+    {
+      "id": 1017,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.",
+      "transliteration": "Ya Hayyu Ya Qayyumu bi-rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata 'ayn.",
+      "meaning": {
+        "en": "O Ever-Living, O Sustainer of all existence, by Your mercy I seek relief; rectify all of my affairs and do not leave me to myself even for the blink of an eye."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (570) والسنن الكبرى (10330)، والحاكم (2000) وصححه ووافقه الذهبي، وحسّنه الألباني في الصحيحة (227)، وأورده ابن القيم في زاد المعاد",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (570) & Al-Kubra (10330), Al-Hakim (2000), graded Hasan by Al-Albani in As-Sahihah (227), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "وصية النبي ﷺ لابنته فاطمة رضي الله عنها أن تقوله إذا أصبحت وإذا أمست؛ لنيل معونة الله وتولّيه لأمر العبد كله.",
+        "en": "Advised by the Prophet ﷺ to his daughter Fatimah (may Allah be pleased with her) to recite morning and evening."
+      }
+    },
+    {
+      "id": 1018,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْيَوْمِ: فَتْحَهُ، وَنَصْرَهُ، وَنُورَهُ، وَبَرَكَتَهُ، وَهُدَاهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهِ وَشَرِّ مَا بَعْدَهُ.",
+      "transliteration": "Asbahna wa asbahal-mulku lillahi Rabbil-'alamin. Allahumma inni as'aluka khayra hadhal-yawm: fathahu, wa nasrahu, wa nurahu, wa barakatahu, wa hudah, wa a'udhu bika min sharri ma fihi wa sharri ma ba'dah.",
+      "meaning": {
+        "en": "We have reached the morning and all sovereignty belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of this day: its opening, its victory, its light, its blessing, and its guidance, and I seek refuge in You from the evil within it and the evil after it."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5084)، وأورده ابن القيم في زاد المعاد، وحسّنه ابن حجر في نتائج الأفكار (2/404) وشعيب الأرناؤوط بشواهده",
+        "en": "Abu Dawud (5084), Ibn al-Qayyim in Zad al-Ma'ad (graded Hasan by Ibn Hajar & Shu'ayb al-Arna'ut)"
+      },
+      "virtue": {
+        "ar": "استفتاح اليوم بطلب الفتح والنصر والنور والبركة والهداية من الله.",
+        "en": "Starting the day by asking Allah for opening, victory, light, blessing, and guidance."
+      }
+    },
+    {
+      "id": 1019,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ.",
+      "transliteration": "Asbahna 'ala fitratil-Islam, wa 'ala kalimatil-ikhlas, wa 'ala dini nabiyyina Muhammadin sallallahu 'alayhi wa sallam, wa 'ala millati abina Ibrahima hanifan musliman wa ma kana minal-mushrikin.",
+      "meaning": {
+        "en": "We have reached the morning upon the natural religion of Islam, the word of pure devotion (Tawhid), the religion of our Prophet Muhammad ﷺ, and the faith of our father Ibrahim, upright and submitting to Allah, and he was not of the polytheists."
+      },
+      "source": {
+        "ar": "رواه أحمد (15360 و21144)، والنسائي في عمل اليوم والليلة (1)، وصححه النووي وابن باز والألباني، وأورده ابن القيم في زاد المعاد",
+        "en": "Ahmad (15360, 21144), An-Nasa'i in 'Amal al-Yawm wal-Laylah (1) (Sahih per An-Nawawi, Ibn Baz & Al-Albani), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "تجديد العهد مع الله على التوحيد الخالص والبراءة من الشرك كل صباح.",
+        "en": "Renewing the covenant of pure monotheism and disavowal of polytheism every morning."
+      }
+    },
+    {
+      "id": 1020,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "سُبْحَانَ اللهِ وَبِحَمْدِهِ: عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ.",
+      "transliteration": "Subhanallahi wa bi-hamdihi: 'adada khalqih, wa rida nafsih, wa zinata 'arshih, wa midada kalimatih.",
+      "meaning": {
+        "en": "Glory and praise be to Allah, as much as the number of His creation, as much as pleases Him, as much as the weight of His Throne, and as much as the ink of His words."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2726)",
+        "en": "Sahih Muslim (2726)"
+      },
+      "virtue": {
+        "ar": "أربع كلمات تعدل وتزن في الميزان الجلوسَ الطويل للذكر من الفجر حتى الضحى.",
+        "en": "Four phrases that outweigh sitting in continuous remembrance from Fajr until mid-morning."
+      }
+    },
+    {
+      "id": 1021,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا.",
+      "transliteration": "Allahumma inni as'aluka 'ilman nafi'an, wa rizqan tayyiban, wa 'amalan mutaqabbala.",
+      "meaning": {
+        "en": "O Allah, I ask You for beneficial knowledge, goodly provision, and acceptable deeds."
+      },
+      "source": {
+        "ar": "رواه ابن ماجه (925)، وأحمد (26602)، والنسائي في عمل اليوم والليلة (102)، وصححه ابن حجر والألباني",
+        "en": "Ibn Majah (925), Ahmad (26602), An-Nasa'i in 'Amal al-Yawm wal-Laylah (102) (Sahih per Ibn Hajar & Al-Albani)"
+      },
+      "virtue": {
+        "ar": "كان النبي ﷺ يقوله إذا صلى الصبح حين يُسلّم؛ جامع لخيري العلم والعمل والرزق الحلال.",
+        "en": "Recited by the Prophet ﷺ right after the Fajr prayer; encompassing beneficial knowledge, lawful provision, and accepted deeds."
+      }
+    },
+    {
+      "id": 1022,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu, yuhyi wa yumitu, wa Huwa 'ala kulli shay'in qadir.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, He gives life and causes death, and He is over all things omnipotent (10 times after Fajr prayer)."
+      },
+      "source": {
+        "ar": "رواه الترمذي (3474)، وأحمد (17990)، والنسائي في عمل اليوم والليلة (126)، وحسّنه الترمذي وابن حجر والألباني لغيره في صحيح الترغيب (477)",
+        "en": "At-Tirmidhi (3474), Ahmad (17990), An-Nasa'i in 'Amal al-Yawm wal-Laylah (126) (graded Hasan li-ghayrih by At-Tirmidhi, Ibn Hajar & Al-Albani in Sahih at-Targhib 477)"
+      },
+      "virtue": {
+        "ar": "تُقال فور السلام من صلاة الفجر قبل أن يتكلم؛ كتب الله له عشر حسنات، ومحا عنه عشر سيئات، ورفع له عشر درجات، وكان في حرز من كل مكروه وحُرس من الشيطان حتى يمسي.",
+        "en": "Said immediately after Fajr prayer before speaking; Allah writes 10 good deeds, erases 10 sins, raises 10 degrees, and protects him from Satan and all harm until evening."
+      }
+    },
+    {
+      "id": 1023,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَأَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ وَالْبُخْلِ، وَأَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ، وَقَهْرِ الرِّجَالِ.",
+      "transliteration": "Allahumma inni a'udhu bika minal-hammi wal-hazan, wa a'udhu bika minal-'ajzi wal-kasal, wa a'udhu bika minal-jubni wal-bukhl, wa a'udhu bika min ghalabatid-dayni wa qahrir-rijal.",
+      "meaning": {
+        "en": "O Allah, I seek refuge in You from anxiety and sorrow, I seek refuge in You from incapacity and laziness, I seek refuge in You from cowardice and miserliness, and I seek refuge in You from being heavily in debt and from being overpowered by men."
+      },
+      "source": {
+        "ar": "رواه البخاري في صحيحه (6369) ومسلم بمعناه (2706) كدعاء مطلق يكثر منه النبي ﷺ",
+        "en": "Sahih al-Bukhari (6369) & Sahih Muslim (2706) as a frequent general supplication of the Prophet ﷺ"
+      },
+      "virtue": {
+        "ar": "كان النبي ﷺ يُكثر من هذا الدعاء لتفريج الهموم والغموم، وقضاء الديون، ودفع أسباب الضعف النفسي والبدني.",
+        "en": "The Prophet ﷺ frequently made this supplication for relief from worries and grief, settling of debts, and protection from psychological and physical weakness."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: أصل الدعاء في الصحيحين من أكثر أدعية النبي ﷺ مطلقاً في كل وقت، أما حديث أبي أمامة عند أبي داود (1555) بتقييده بالصباح والمساء ففي إسناده غسان بن عوف وهو ضعيف، فيُدعى به مطلقاً دون اعتقاد تخصيص واجب.",
+        "en": "Verification note: This supplication is authentic in Al-Bukhari as a frequent general du'a at any time, whereas the specific narration restricting it to morning and evening in Abu Dawud (1555) has a weak chain."
+      }
+    },
+    {
+      "id": 1024,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ.",
+      "transliteration": "Allahumma inni a'udhu bika an ushrika bika wa ana a'lam, wa astaghfiruka lima la a'lam.",
+      "meaning": {
+        "en": "O Allah, I seek refuge in You from knowingly associating anything with You, and I seek Your forgiveness for what I do unknowingly."
+      },
+      "source": {
+        "ar": "رواه البخاري في الأدب المفرد (716)، وأحمد (19606)، وصححه الألباني في صحيح الأدب المفرد (551)، وأورده ابن القيم في بدائع الفوائد",
+        "en": "Al-Bukhari in Al-Adab al-Mufrad (716), Ahmad (19606) (Sahih per Al-Albani), Ibn al-Qayyim in Bada'i al-Fawa'id"
+      },
+      "virtue": {
+        "ar": "علّمه النبي ﷺ لأبي بكر الصديق رضي الله عنه ليذهب عنه الشرك قليله وكثيره، ظاهره وخفيّه.",
+        "en": "Taught by the Prophet ﷺ to Abu Bakr as-Siddiq (may Allah be pleased with him) to remove minor and major, apparent and hidden shirk."
+      }
+    },
+    {
+      "id": 1025,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "سُبْحَانَ اللهِ وَبِحَمْدِهِ.",
+      "transliteration": "Subhanallahi wa bi-hamdih.",
+      "meaning": {
+        "en": "Glory and praise be to Allah."
+      },
+      "source": {
+        "ar": "رواه البخاري (6405) ومسلم (2692)، وجاء بلفظ «سبحان الله العظيم وبحمده» عند أبي داود (5091) وصححه الألباني",
+        "en": "Sahih al-Bukhari (6405) & Sahih Muslim (2692); Abu Dawud (5091)"
+      },
+      "virtue": {
+        "ar": "حُطّت خطاياه وإن كانت مثل زبد البحر، ولم يأتِ أحد يوم القيامة بأفضل مما جاء به إلا أحد قال مثل ما قال أو زاد عليه.",
+        "en": "His sins are forgiven even if they were like the foam of the sea, and none will bring anything better on the Day of Resurrection except one who said the same or more."
+      }
+    },
+    {
+      "id": 1026,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "سُبْحَانَ اللَّهِ.",
+      "transliteration": "Subhanallah.",
+      "meaning": {
+        "en": "Glory be to Allah."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (578) والسنن الكبرى (10657)، وحسّنه المنذري والألباني في صحيح الترغيب (658)، وأصل تفضيل التسبيح مائة في مسلم (2698)",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (578) & Al-Kubra (10657 - graded Hasan in Sahih at-Targhib 658), Sahih Muslim (2698)"
+      },
+      "virtue": {
+        "ar": "مَن قال «سبحان الله» مائة مرة قبل طلوع الشمس وقبل غروبها، كانت أفضل من مائة بَدَنة (ناقة) تُهدى في سبيل الله؛ وفي حديث مسلم (2698): يُكتب لمن سبّح مائة تسبيحة ألف حسنة أو يُحط عنه ألف خطيئة.",
+        "en": "Whoever says 'Subhanallah' 100 times before sunrise and before sunset, it is better than 100 camels sacrificed in Allah's cause, and 1,000 good deeds are recorded or 1,000 sins erased."
+      }
+    },
+    {
+      "id": 1027,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "الْحَمْدُ لِلَّهِ.",
+      "transliteration": "Alhamdulillah.",
+      "meaning": {
+        "en": "All praise is for Allah."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (578) والسنن الكبرى (10657)، وحسّنه المنذري والألباني في صحيح الترغيب (658)",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (578) & Al-Kubra (10657 - graded Hasan by Al-Mundhiri & Al-Albani in Sahih at-Targhib 658)"
+      },
+      "virtue": {
+        "ar": "مَن قال «الحمد لله» مائة مرة قبل طلوع الشمس وقبل غروبها، كانت أفضل من مائة فرس يُحمل عليها في سبيل الله.",
+        "en": "Whoever says 'Alhamdulillah' 100 times before sunrise and before sunset, it is better than 100 horses outfitted in the cause of Allah."
+      }
+    },
+    {
+      "id": 1028,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "اللَّهُ أَكْبَرُ.",
+      "transliteration": "Allahu Akbar.",
+      "meaning": {
+        "en": "Allah is the Greatest."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (578) والسنن الكبرى (10657)، وحسّنه المنذري والألباني في صحيح الترغيب (658)",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (578) & Al-Kubra (10657 - graded Hasan by Al-Mundhiri & Al-Albani in Sahih at-Targhib 658)"
+      },
+      "virtue": {
+        "ar": "مَن قال «الله أكبر» مائة مرة قبل طلوع الشمس وقبل غروبها، كانت أفضل من عتق مائة رقبة.",
+        "en": "Whoever says 'Allahu Akbar' 100 times before sunrise and before sunset, it is better than freeing 100 slaves."
+      }
+    },
+    {
+      "id": 1029,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent."
+      },
+      "source": {
+        "ar": "متفق عليه: البخاري (3293 و6403) ومسلم (2691)؛ وثبت قولها عشر مرات صباحاً ومساءً عند أبي داود (5077) وأحمد (8719) وصححه الألباني",
+        "en": "Sahih al-Bukhari (3293, 6403) & Sahih Muslim (2691); saying it 10 times in Abu Dawud (5077) & Ahmad (8719)"
+      },
+      "virtue": {
+        "ar": "كانت له عدل عشر رقاب، وكُتبت له مائة حسنة، ومُحيت عنه مائة سيئة، وكانت له حرزاً من الشيطان يومه ذلك حتى يُمسي، ولم يأتِ أحد بأفضل مما جاء به إلا من عمل أكثر من ذلك.",
+        "en": "Equals freeing ten slaves, writes 100 good deeds, erases 100 sins, serves as a shield from Satan all day until evening, and none brings better except one who did more."
+      }
+    },
+    {
+      "id": 1030,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ.",
+      "transliteration": "Astaghfirullaha wa atubu ilayh.",
+      "meaning": {
+        "en": "I seek the forgiveness of Allah and repent unto Him."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2702)، والبخاري بلفظ أكثر من سبعين مرة (6307)",
+        "en": "Sahih Muslim (2702), Sahih al-Bukhari (6307)"
+      },
+      "virtue": {
+        "ar": "الاقتداء بالنبي ﷺ في توبته واستغفاره كل يوم مائة مرة لمغفرة الذنوب وجلاء القلوب.",
+        "en": "Following the Sunnah of the Prophet ﷺ in seeking daily forgiveness and repentance one hundred times."
+      }
+    },
+    {
+      "id": 1031,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "open",
+      "count": 0,
+      "arabic_text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+      "transliteration": "La hawla wa la quwwata illa billah.",
+      "meaning": {
+        "en": "There is no might nor power except with Allah."
+      },
+      "source": {
+        "ar": "متفق عليه: رواه البخاري (4205) ومسلم (2704)، وأمر النبي ﷺ بالإكثار منها في مسند أحمد (8400) وصحيح ابن حبان (821)",
+        "en": "Sahih al-Bukhari (4205), Sahih Muslim (2704), Musnad Ahmad (8400), Sahih Ibn Hibban (821)"
+      },
+      "virtue": {
+        "ar": "كنز من كنوز الجنة، وباب عظيم للإعانة والتبرؤ من الحول والقوة إلا بالله (ذكر مطلق للإكثار منه دون تقييد بعدد).",
+        "en": "A treasure from the treasures of Paradise and a gateway to divine assistance (unrestricted remembrance without a fixed number)."
+      }
+    },
+    {
+      "id": 1032,
+      "category_id": 1,
+      "sub_category_id": 102,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "open",
+      "count": 10,
+      "arabic_text": "اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ.",
+      "transliteration": "Allahumma salli wa sallim wa barik 'ala nabiyyina Muhammad.",
+      "meaning": {
+        "en": "O Allah, send prayers, peace, and blessings upon our Prophet Muhammad."
+      },
+      "source": {
+        "ar": "أصل فضل الصلاة على النبي ﷺ في صحيح مسلم (384 و408) والنسائي (1297)",
+        "en": "Sahih Muslim (384, 408), An-Nasa'i (1297)"
+      },
+      "virtue": {
+        "ar": "مَن صلى على النبي ﷺ صلاة واحدة صلى الله عليه بها عشراً، وحطّ عنه عشر خطيئات، ورفعه عشر درجات.",
+        "en": "Whoever sends blessings upon the Prophet ﷺ once, Allah sends blessings upon him tenfold, erases ten sins, and raises him ten degrees."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: أصل الإكثار من الصلاة على النبي ﷺ ثابت في الصحيحين، أما حديث أبي الدرداء في تقييدها بعشر مرات حين يصبح وحين يمسي لإدراك الشفاعة فرواه الطبراني وفي إسناده انقطاع بين خالد بن معدان وأبي الدرداء كما حققه الألباني في ضعيف الترغيب (397)، وأكمل الصيغ هي الصلاة الإبراهيمية الثابتة في الصحيحين.",
+        "en": "Verification note: Sending abundant blessings upon the Prophet ﷺ is established in Sahih Muslim; however, the specific narration restricting it to 10 times morning and evening in At-Tabarani has a disconnected chain (Da'if at-Targhib 397). The most complete wording is As-Salah Al-Ibrahimiyyah."
+      }
+    },
+    {
+      "id": 1033,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾ [البقرة: 255]",
+      "transliteration": "A'udhu billahi minash-shaytanir-rajim. Allahu la ilaha illa Huwal-Hayyul-Qayyum, la ta'khudhuhu sinatun wa la nawm, lahu ma fis-samawati wa ma fil-ard, man dhal-ladhi yashfa'u 'indahu illa bi-idhnih, ya'lamu ma bayna aydihim wa ma khalfahum, wa la yuhituna bi-shay'in min 'ilmihi illa bima sha', wasi'a Kursiyyuhus-samawati wal-ard, wa la ya'uduhu hifdhuhuma, wa Huwal-'Aliyyul-'Adhim.",
+      "meaning": {
+        "en": "I seek refuge in Allah from the accursed Satan. Allah — there is no deity worthy of worship except Him, the Ever-Living, the All-Sustaining. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great. (Surah Al-Baqarah 2:255)"
+      },
+      "source": {
+        "ar": "سورة البقرة (آية 255) — رواه النسائي في عمل اليوم والليلة (960) والسنن الكبرى (10795) والطبراني؛ جَوّد إسناده المنذري وصححه الألباني بشواهده في صحيح الترغيب (662)، وأورده ابن القيم في الوابل الصيب",
+        "en": "Surah Al-Baqarah (2:255) — An-Nasa'i in 'Amal al-Yawm wal-Laylah (960) & Al-Kubra (10795), At-Tabarani; graded Jayyid by Al-Mundhiri and Sahih via corroborating routes by Al-Albani (Sahih at-Targhib 662)"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يُمسي أُجير من الجن حتى يُصبح.",
+        "en": "Whoever recites it in the evening is protected from the jinn until morning."
+      }
+    },
+    {
+      "id": 1034,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n﴿آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ (285) لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ (286)﴾ [البقرة: 285-286]",
+      "transliteration": "A'udhu billahi minash-shaytanir-rajim. Amanar-Rasulu bima unzila ilayhi mir-Rabbihi wal-mu'minun, kullun amana billahi wa mala'ikatihi wa kutubihi wa rusulih, la nufarriqu bayna ahadim-mir-rusulih, wa qalu sami'na wa ata'na ghufranaka Rabbana wa ilaykal-masir. La yukallifullahu nafsan illa wus'aha, laha ma kasabat wa 'alayha maktasabat, Rabbana la tu'akhidhna in nasina aw akhta'na, Rabbana wa la tahmil 'alayna isran kama hamaltahu 'alal-ladhina min qablina, Rabbana wa la tuhammilna ma la taqata lana bih, wa'fu 'anna waghfir lana warhamna, Anta Mawlana fansurna 'alal-qawmil-kafirin.",
+      "meaning": {
+        "en": "I seek refuge in Allah from the accursed Satan. The Messenger has believed in what was revealed to him from his Lord, and so have the believers. All of them have believed in Allah and His angels and His books and His messengers, saying: We make no distinction between any of His messengers. And they say: We hear and we obey. We seek Your forgiveness, our Lord, and to You is the final destination. Allah does not charge a soul except within its capacity. It will have the consequence of what good it has gained, and it will bear the consequence of what evil it has earned. Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our Protector, so give us victory over the disbelieving people. (Surah Al-Baqarah 2:285-286)"
+      },
+      "source": {
+        "ar": "سورة البقرة (285-286) — متفق عليه؛ رواه البخاري (5009) ومسلم (807) من حديث أبي مسعود الأنصاري رضي الله عنه",
+        "en": "Surah Al-Baqarah (2:285-286) — Sahih al-Bukhari (5009) & Sahih Muslim (807)"
+      },
+      "virtue": {
+        "ar": "مَن قرأ بالآيتين من آخر سورة البقرة في ليلة كفتاه (من كل سوء وشر، أو كفتاه عن قيام الليل).",
+        "en": "Whoever recites the last two verses of Surah Al-Baqarah at night, they will suffice him against all harm or suffice him for night prayer."
+      }
+    },
+    {
+      "id": 1035,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ هُوَ اللَّهُ أَحَدٌ (1) اللَّهُ الصَّمَدُ (2) لَمْ يَلِدْ وَلَمْ يُولَدْ (3) وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ (4)﴾ [الإخلاص: 1-4]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul Huwallahu Ahad, Allahus-Samad, lam yalid wa lam yulad, wa lam yakun lahu kufuwan ahad.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent. (Surah Al-Ikhlas 112:1-4)"
+      },
+      "source": {
+        "ar": "سورة الإخلاص — رواه أبو داود (5082)، والترمذي (3575) وقال: حسن صحيح، والنسائي (5428)، وأورده ابن القيم في زاد المعاد",
+        "en": "Surah Al-Ikhlas — Abu Dawud (5082), At-Tirmidhi (3575 - Hasan Sahih), An-Nasa'i (5428), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "تعدل ثلث القرآن، ومَن قرأها مع المعوذتين ثلاث مرات حين يمسي كفته من كل شيء.",
+        "en": "Equals one-third of the Quran; reciting it with Al-Mu'awwidhatayn three times in the evening suffices against everything."
+      }
+    },
+    {
+      "id": 1036,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1) مِن شَرِّ مَا خَلَقَ (2) وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ (3) وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (4) وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ (5)﴾ [الفلق: 1-5]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul a'udhu bi-Rabbil-falaq, min sharri ma khalaq, wa min sharri ghasiqin idha waqab, wa min sharrin-naffathati fil-'uqad, wa min sharri hasidin idha hasad.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: I seek refuge in the Lord of daybreak, from the evil of that which He created, and from the evil of darkness when it settles, and from the evil of the blowers in knots, and from the evil of an envier when he envies. (Surah Al-Falaq 113:1-5)"
+      },
+      "source": {
+        "ar": "سورة الفلق — رواه أبو داود (5082)، والترمذي (3575) وقال: حسن صحيح، والنسائي (5428)، وأورده ابن القيم في زاد المعاد",
+        "en": "Surah Al-Falaq — Abu Dawud (5082), At-Tirmidhi (3575 - Hasan Sahih), An-Nasa'i (5428), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "مَن قرأها مع الإخلاص والناس ثلاث مرات حين يمسي كفته من كل شيء وحفظته من السحر والحسد والشرور.",
+        "en": "Reciting it with Al-Ikhlas and An-Nas three times in the evening protects from magic, envy, and all harm."
+      }
+    },
+    {
+      "id": 1037,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ (1) مَلِكِ النَّاسِ (2) إِلَٰهِ النَّاسِ (3) مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (4) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (5) مِنَ الْجِنَّةِ وَالنَّاسِ (6)﴾ [الناس: 1-6]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul a'udhu bi-Rabbin-nas, Malikin-nas, Ilahin-nas, min sharril-waswasil-khannas, alladhi yuwaswisu fi sudurin-nas, minal-jinnati wan-nas.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer who whispers into the breasts of mankind, from among the jinn and mankind. (Surah An-Nas 114:1-6)"
+      },
+      "source": {
+        "ar": "سورة الناس — رواه أبو داود (5082)، والترمذي (3575) وقال: حسن صحيح، والنسائي (5428)، وأورده ابن القيم في زاد المعاد",
+        "en": "Surah An-Nas — Abu Dawud (5082), At-Tirmidhi (3575 - Hasan Sahih), An-Nasa'i (5428), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "حصن حصين من وساوس الشيطان من الجن والإنس؛ مَن قرأ المعوذات ثلاثاً مساءً كفته من كل شيء.",
+        "en": "A strong fortress against whispers of devils from jinn and mankind; reciting the three Surahs thrice in the evening suffices against all harm."
+      }
+    },
+    {
+      "id": 1038,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ.",
+      "transliteration": "Amsayna wa amsal-mulku lillah, walhamdu lillah, la ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir. Rabbi as'aluka khayra ma fi hadhihil-laylati wa khayra ma ba'daha, wa a'udhu bika min sharri ma fi hadhihil-laylati wa sharri ma ba'daha. Rabbi a'udhu bika minal-kasali wa su'il-kibar, Rabbi a'udhu bika min 'adhabin fin-nari wa 'adhabin fil-qabr.",
+      "meaning": {
+        "en": "We have reached the evening and at this very time all sovereignty belongs to Allah, and all praise is for Allah. None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent. My Lord, I ask You for the good of this night and the good of what follows it, and I seek refuge in You from the evil of this night and the evil of what follows it. My Lord, I seek refuge in You from laziness and senility. My Lord, I seek refuge in You from torment in the Fire and torment in the grave."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2723) من حديث عبد الله بن مسعود رضي الله عنه",
+        "en": "Sahih Muslim (2723)"
+      },
+      "virtue": {
+        "ar": "تحصيل خير الليلة ودفع شرها، والنجاة من آفات الدنيا وعذاب القبر والنار.",
+        "en": "Attaining the goodness of the night, warding off its evil, and seeking refuge from worldly trials and torment of the grave and Fire."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: هذا الذكر الصحيح في مسلم يُغني عن الأثر الضعيف عند ابن أبي شيبة بزيادة «أعوذ بالله الذي يمسك السماء أن تقع على الأرض...» لضعف أشعث بن سوار في إسناده، وعن حديث «اللهم إن هذا إقبال ليلك وإدبار نهارك...» عند أبي داود (530) لجهالة أبي كثير مولى أم سلمة كما حققه الألباني والأرناؤوط.",
+        "en": "Verification note: This authentic narration in Sahih Muslim suffices over the weak report in Ibn Abi Shaybah ('A'udhu billahil-ladhi yumsikus-sama'...') and the narration at Maghrib ('Allahumma inna hadha iqbalu laylik...') in Abu Dawud (530), which contains an unknown narrator."
+      }
+    },
+    {
+      "id": 1039,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ.",
+      "transliteration": "Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, wa ilaykal-masir.",
+      "meaning": {
+        "en": "O Allah, by Your leave we have reached the evening and by Your leave we have reached the morning, by Your leave we live and die, and unto You is our final return."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5068)، والترمذي (3391)، وابن ماجه (3868)، والنسائي في عمل اليوم والليلة (551)، وصححه الألباني، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5068), At-Tirmidhi (3391), Ibn Majah (3868), An-Nasa'i in 'Amal al-Yawm wal-Laylah (551) (Sahih), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "إقرار العبد بافتقاره التام لله في حياته وموته ومصيره إليه.",
+        "en": "Affirming the servant's complete dependence on Allah in life, death, and final return."
+      }
+    },
+    {
+      "id": 1040,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
+      "transliteration": "Allahumma Anta Rabbi la ilaha illa Ant, khalaqtani wa ana 'abduk, wa ana 'ala 'ahdika wa wa'dika mastata't, a'udhu bika min sharri ma sana't, abu'u laka bi-ni'matika 'alayya, wa abu'u laka bi-dhanbi faghfir li, fa-innahu la yaghfirudh-dhunuba illa Ant.",
+      "meaning": {
+        "en": "O Allah, You are my Lord, none has the right to be worshipped except You. You created me and I am Your servant, and I abide to Your covenant and promise as best I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favor upon me, and I acknowledge my sin, so forgive me, for verily none can forgive sins except You."
+      },
+      "source": {
+        "ar": "رواه البخاري في صحيحه (6306) من حديث شداد بن أوس رضي الله عنه",
+        "en": "Sahih al-Bukhari (6306)"
+      },
+      "virtue": {
+        "ar": "سيد الاستغفار؛ مَن قالها من الليل موقناً بها فمات قبل أن يُصبح فهو من أهل الجنة.",
+        "en": "The Master Supplication for Forgiveness; whoever says it at night with firm conviction and dies before morning enters Paradise."
+      }
+    },
+    {
+      "id": 1041,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 4,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَمْسَيْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ.",
+      "transliteration": "Allahumma inni amsaytu ush-hiduka, wa ush-hidu hamalata 'arshik, wa mala'ikatak, wa jami'a khalqik, annaka Antallahu la ilaha illa Anta wahdaka la sharika lak, wa anna Muhammadan 'abduka wa rasuluk.",
+      "meaning": {
+        "en": "O Allah, I have reached the evening calling upon You, the bearers of Your Throne, Your angels, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You alone without partner, and that Muhammad is Your servant and Messenger."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5069)، والبخاري في الأدب المفرد (1201)، والنسائي في عمل اليوم والليلة (9)، وحسّنه ابن حجر في نتائج الأفكار (2/371) وابن القيم في زاد المعاد وابن باز",
+        "en": "Abu Dawud (5069), Al-Bukhari in Al-Adab al-Mufrad (1201), An-Nasa'i in 'Amal al-Yawm wal-Laylah (9) (graded Hasan by Ibn Hajar, Ibn al-Qayyim & Ibn Baz)"
+      },
+      "virtue": {
+        "ar": "مَن قالها مرة أعتق الله ربعه من النار، ومَن قالها أربع مرات أعتقه الله كله من النار.",
+        "en": "Whoever says it once, Allah frees a quarter of him from the Fire; whoever says it four times, Allah frees him entirely from the Fire."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: اختلف الحفاظ في وصله ووقفه؛ فحسّنه مرفوعاً ابن حجر وابن القيم وابن باز، وضعّفه مرفوعاً الألباني في الضعيفة (1041)، والعمل به في فضائل الذكر واسع عند من حسّن إسناده.",
+        "en": "Verification note: Graded Hasan by Ibn Hajar, Ibn al-Qayyim, and Ibn Baz, though Al-Albani weakened its elevated chain."
+      }
+    },
+    {
+      "id": 1042,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ مَا أَمْسَى بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ، فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ.",
+      "transliteration": "Allahumma ma amsa bi min ni'matin aw bi-ahadin min khalqik, fa-minka wahdaka la sharika lak, falakal-hamdu wa lakash-shukr.",
+      "meaning": {
+        "en": "O Allah, whatever blessing has been received by me or any of Your creation this evening is from You alone, without partner; so to You belongs all praise and to You belongs all thanks."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5073)، والنسائي في عمل اليوم والليلة (7)، وابن حبان (861)، وحسّنه ابن حجر في نتائج الأفكار (2/378) وابن باز، وأورده ابن تيمية في الكلم الطيب وابن القيم في زاد المعاد",
+        "en": "Abu Dawud (5073), An-Nasa'i in 'Amal al-Yawm wal-Laylah (7), Ibn Hibban (861) (graded Hasan by Ibn Hajar & Ibn Baz)"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يمسي فقد أدّى شكر ليلته.",
+        "en": "Whoever says it in the evening has fulfilled his obligation of gratitude for that night."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: هذا الذكر الحسن يُغني عن الحديث المشتهر الضعيف: «اللهم إني أمسيت منك في نعمة وعافية وستر فأتم نعمتك علي...» الذي رواه ابن السني وضعّفه النووي وابن حجر والألباني.",
+        "en": "Verification note: This authentic remembrance suffices over the widespread weak narration 'Allahumma inni amsaytu minka fi ni'matin wa 'afiyatin wa sitr...' (weakened by An-Nawawi, Ibn Hajar, and Al-Albani)."
+      }
+    },
+    {
+      "id": 1043,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ.",
+      "transliteration": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi basari, la ilaha illa Ant. Allahumma inni a'udhu bika minal-kufri wal-faqr, wa a'udhu bika min 'adhabil-qabr, la ilaha illa Ant.",
+      "meaning": {
+        "en": "O Allah, grant me health in my body; O Allah, grant me health in my hearing; O Allah, grant me health in my sight. None has the right to be worshipped except You. O Allah, I seek refuge in You from disbelief and poverty, and I seek refuge in You from the torment of the grave. None has the right to be worshipped except You."
+      },
+      "source": {
+        "ar": "رواه أحمد (20430)، وأبو داود (5090)، والبخاري في الأدب المفرد (701)، والنسائي في عمل اليوم والليلة (22)، وحسّن إسناده ابن باز والألباني",
+        "en": "Ahmad (20430), Abu Dawud (5090), Al-Bukhari in Al-Adab al-Mufrad (701), An-Nasa'i in 'Amal al-Yawm wal-Laylah (22) (Hasan per Ibn Baz & Al-Albani)"
+      },
+      "virtue": {
+        "ar": "حفظ الجوارح والحواس، والوقاية من الكفر والفقر وعذاب القبر.",
+        "en": "Preservation of physical health and senses, and protection from disbelief, poverty, and torment of the grave."
+      }
+    },
+    {
+      "id": 1044,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "athar",
+      "authenticity": {
+        "ar": "أثر صحيح",
+        "en": "Authentic Report"
+      },
+      "frequency_code": "repeated",
+      "count": 7,
+      "arabic_text": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.",
+      "transliteration": "Hasbiyallahu la ilaha illa Huwa 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Adhim.",
+      "meaning": {
+        "en": "Allah is sufficient for me; there is no deity except Him. Upon Him I have relied, and He is the Lord of the Great Throne."
+      },
+      "source": {
+        "ar": "رواه أبو داود موقوفاً على أبي الدرداء رضي الله عنه (5081)، وصحح إسناده موقوفاً الأرناؤوط وقال إن له حكم الرفع",
+        "en": "Abu Dawud (5081) narrated as Mawquf from Abu ad-Darda'; authenticated as Mawquf with the ruling of Marfu' by Al-Arna'ut"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يصبح وحين يمسي سبع مرات كفاه الله ما أهمّه من أمر الدنيا والآخرة.",
+        "en": "Whoever says it seven times in the morning and evening, Allah will suffice him against whatever concerns him in this world and the Hereafter."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: صحّح إسنادَه موقوفاً على أبي الدرداء الأرناؤوطُ وقال له حكم الرفع، بينما ضعّفه مرفوعاً وموقوفاً الألباني في السلسلة الضعيفة (5287) وجمعٌ من نقاد الحديث لعلة في إسناده؛ والآية نفسها من سورة التوبة (129) ثابتة في القرآن الكريم.",
+        "en": "Verification note: Graded authentic as Mawquf with the ruling of Marfu' by Al-Arna'ut, while Al-Albani (As-Silsilah ad-Da'ifah 5287) and several Hadith critics weakened both its Marfu' and Mawquf chains; the verse itself is from Surah At-Tawbah (9:129)."
+      }
+    },
+    {
+      "id": 1045,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي.",
+      "transliteration": "Allahumma inni as'alukal-'afwa wal-'afiyata fid-dunya wal-akhirah. Allahumma inni as'alukal-'afwa wal-'afiyata fi dini wa dunyaya wa ahli wa mali. Allahummastur 'awrati wa amin raw'ati. Allahummahfadhni min bayni yadayya, wa min khalfi, wa 'an yamini, wa 'an shimali, wa min fawqi, wa a'udhu bi-'adhamatika an ughtala min tahti.",
+      "meaning": {
+        "en": "O Allah, I ask You for pardon and well-being in this life and the next. O Allah, I ask You for pardon and well-being in my religion, my worldly affairs, my family, and my wealth. O Allah, conceal my faults and calm my fears. O Allah, guard me from in front of me, behind me, on my right, on my left, and from above me, and I seek refuge in Your greatness from being destroyed from beneath me."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5074)، وابن ماجه (3871)، وأحمد (4785)، وابن حبان (961)، والحاكم (1902) وصححه ووافقه الذهبي والألباني، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5074), Ibn Majah (3871), Ahmad (4785), Ibn Hibban (961), Al-Hakim (1902 - Sahih), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "لم يكن النبي ﷺ يدع هؤلاء الدعوات حين يمسي وحين يصبح؛ لحفظ الدين والأهل والمال والنفس من كل جهة.",
+        "en": "The Prophet ﷺ never abandoned these supplications in the morning and evening for comprehensive protection."
+      }
+    },
+    {
+      "id": 1046,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
+      "transliteration": "Allahumma 'Alimal-ghaybi wash-shahadah, Fatiras-samawati wal-ard, Rabba kulli shay'in wa malikah, ash-hadu an la ilaha illa Ant, a'udhu bika min sharri nafsi, wa min sharrish-shaytani wa shirkih, wa an aqtarifa 'ala nafsi su'an aw ajurrahu ila muslim.",
+      "meaning": {
+        "en": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped except You. I seek refuge in You from the evil of my own soul and from the evil of Satan and his polytheism, and from bringing evil upon myself or dragging it upon any Muslim."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5067)، والترمذي (3392 و3529)، وأحمد (51)، والبخاري في الأدب المفرد (1202)، وصححه الألباني، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5067), At-Tirmidhi (3392, 3529), Ahmad (51), Al-Adab al-Mufrad (1202) (Sahih), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "وصية النبي ﷺ لأبي بكر الصديق رضي الله عنه ليقوله إذا أصبح وإذا أمسى؛ للعصمة من شر النفس ووساوس الشيطان وظلم الخلق.",
+        "en": "Advised by the Prophet ﷺ to Abu Bakr as-Siddiq (may Allah be pleased with him) to be said morning and evening."
+      }
+    },
+    {
+      "id": 1047,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.",
+      "transliteration": "Bismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.",
+      "meaning": {
+        "en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5088)، والترمذي (3388) وقال: حسن صحيح غريب، وابن ماجه (3869)، وابن حبان (852)، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5088), At-Tirmidhi (3388 - Hasan Sahih), Ibn Majah (3869), Ibn Hibban (852), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "مَن قالها ثلاث مرات حين يمسي لم تُصبه فجأة بلاء حتى يُصبح، ولم يضره شيء.",
+        "en": "Whoever says it three times in the evening will not be struck by sudden affliction until morning, nor harmed by anything."
+      }
+    },
+    {
+      "id": 1048,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا.",
+      "transliteration": "Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin sallallahu 'alayhi wa sallama nabiyya.",
+      "meaning": {
+        "en": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad ﷺ as my Prophet."
+      },
+      "source": {
+        "ar": "رواه أحمد (18967)، وأبو داود (5072)، والترمذي (3389)، وابن ماجه (3870)، والنسائي في عمل اليوم والليلة (4)، وحسّنه ابن حجر في نتائج الأفكار (2/389) وابن القيم في زاد المعاد وابن باز؛ وثبت مطلقاً في صحيح مسلم (386)",
+        "en": "Ahmad (18967), Abu Dawud (5072), At-Tirmidhi (3389), Ibn Majah (3870) (graded Hasan by Ibn Hajar, Ibn al-Qayyim & Ibn Baz); base in Sahih Muslim (386)"
+      },
+      "virtue": {
+        "ar": "مَن قالها ثلاثاً حين يمسي كان حقاً على الله أن يُرضيه يوم القيامة.",
+        "en": "Whoever says it three times in the evening, it becomes a right upon Allah to please him on the Day of Resurrection."
+      }
+    },
+    {
+      "id": 1049,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.",
+      "transliteration": "Ya Hayyu Ya Qayyumu bi-rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata 'ayn.",
+      "meaning": {
+        "en": "O Ever-Living, O Sustainer of all existence, by Your mercy I seek relief; rectify all of my affairs and do not leave me to myself even for the blink of an eye."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (570) والسنن الكبرى (10330)، والحاكم (2000) وصححه ووافقه الذهبي، وحسّنه الألباني في الصحيحة (227)، وأورده ابن القيم في زاد المعاد",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (570) & Al-Kubra (10330), Al-Hakim (2000), graded Hasan by Al-Albani in As-Sahihah (227), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "وصية النبي ﷺ لابنته فاطمة رضي الله عنها أن تقوله إذا أصبحت وإذا أمست؛ لنيل معونة الله وتولّيه لأمر العبد كله.",
+        "en": "Advised by the Prophet ﷺ to his daughter Fatimah (may Allah be pleased with her) to recite morning and evening."
+      }
+    },
+    {
+      "id": 1050,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ: فَتْحَهَا، وَنَصْرَهَا، وَنُورَهَا، وَبَرَكَتَهَا، وَهُدَاهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهَا وَشَرِّ مَا بَعْدَهَا.",
+      "transliteration": "Amsayna wa amsal-mulku lillahi Rabbil-'alamin. Allahumma inni as'aluka khayra hadhihil-laylah: fathaha, wa nasraha, wa nuraha, wa barakataha, wa hudaha, wa a'udhu bika min sharri ma fiha wa sharri ma ba'daha.",
+      "meaning": {
+        "en": "We have reached the evening and all sovereignty belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of this night: its opening, its victory, its light, its blessing, and its guidance, and I seek refuge in You from the evil within it and the evil after it."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5084)، وأورده ابن القيم في زاد المعاد، وحسّنه ابن حجر في نتائج الأفكار (2/404) وشعيب الأرناؤوط بشواهده",
+        "en": "Abu Dawud (5084), Ibn al-Qayyim in Zad al-Ma'ad (graded Hasan by Ibn Hajar & Shu'ayb al-Arna'ut)"
+      },
+      "virtue": {
+        "ar": "استفتاح الليلة بطلب الفتح والنصر والنور والبركة والهداية من الله.",
+        "en": "Starting the night by asking Allah for opening, victory, light, blessing, and guidance."
+      }
+    },
+    {
+      "id": 1051,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ.",
+      "transliteration": "Amsayna 'ala fitratil-Islam, wa 'ala kalimatil-ikhlas, wa 'ala dini nabiyyina Muhammadin sallallahu 'alayhi wa sallam, wa 'ala millati abina Ibrahima hanifan musliman wa ma kana minal-mushrikin.",
+      "meaning": {
+        "en": "We have reached the evening upon the natural religion of Islam, the word of pure devotion (Tawhid), the religion of our Prophet Muhammad ﷺ, and the faith of our father Ibrahim, upright and submitting to Allah, and he was not of the polytheists."
+      },
+      "source": {
+        "ar": "رواه أحمد (15360 و15367)، والنسائي في عمل اليوم والليلة (1) والسنن الكبرى (9894)، وصححه النووي وابن باز والألباني، وأورده ابن القيم في زاد المعاد",
+        "en": "Ahmad (15360, 15367), An-Nasa'i in 'Amal al-Yawm wal-Laylah (1) & Al-Kubra (9894) (Sahih per An-Nawawi, Ibn Baz & Al-Albani), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "تجديد العهد مع الله على التوحيد الخالص والبراءة من الشرك كل مساء.",
+        "en": "Renewing the covenant of pure monotheism and disavowal of polytheism every evening."
+      }
+    },
+    {
+      "id": 1052,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
+      "transliteration": "A'udhu bi-kalimatillahit-tammati min sharri ma khalaq.",
+      "meaning": {
+        "en": "I seek refuge in the perfect words of Allah from the evil of what He has created."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2709) من حديث أبي هريرة رضي الله عنه، والترمذي (3604)، وأحمد (7898)",
+        "en": "Sahih Muslim (2709), At-Tirmidhi (3604), Ahmad (7898)"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يمسي ثلاث مرات لم تضره حُمَة (لدغة ذي سُمّ) تلك الليلة، وهي حصن من شر كل مخلوق.",
+        "en": "Whoever says it three times in the evening will not be harmed by any venomous sting that night, and it is a fortress against the evil of every creature."
+      }
+    },
+    {
+      "id": 1056,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَأَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ وَالْبُخْلِ، وَأَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ، وَقَهْرِ الرِّجَالِ.",
+      "transliteration": "Allahumma inni a'udhu bika minal-hammi wal-hazan, wa a'udhu bika minal-'ajzi wal-kasal, wa a'udhu bika minal-jubni wal-bukhl, wa a'udhu bika min ghalabatid-dayni wa qahrir-rijal.",
+      "meaning": {
+        "en": "O Allah, I seek refuge in You from anxiety and sorrow, I seek refuge in You from incapacity and laziness, I seek refuge in You from cowardice and miserliness, and I seek refuge in You from being heavily in debt and from being overpowered by men."
+      },
+      "source": {
+        "ar": "رواه البخاري في صحيحه (6369) ومسلم بمعناه (2706) كدعاء مطلق يكثر منه النبي ﷺ",
+        "en": "Sahih al-Bukhari (6369) & Sahih Muslim (2706) as a frequent general supplication of the Prophet ﷺ"
+      },
+      "virtue": {
+        "ar": "كان النبي ﷺ يُكثر من هذا الدعاء لتفريج الهموم والغموم، وقضاء الديون، ودفع أسباب الضعف النفسي والبدني.",
+        "en": "The Prophet ﷺ frequently made this supplication for relief from worries and grief, settling of debts, and protection from psychological and physical weakness."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: أصل الدعاء في الصحيحين من أكثر أدعية النبي ﷺ مطلقاً في كل وقت، أما حديث أبي أمامة عند أبي داود (1555) بتقييده بالصباح والمساء ففي إسناده غسان بن عوف وهو ضعيف، فيُدعى به مطلقاً دون اعتقاد تخصيص واجب.",
+        "en": "Verification note: This supplication is authentic in Al-Bukhari as a frequent general du'a at any time, whereas the specific narration restricting it to morning and evening in Abu Dawud (1555) has a weak chain."
+      }
+    },
+    {
+      "id": 1057,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ.",
+      "transliteration": "Allahumma inni a'udhu bika an ushrika bika wa ana a'lam, wa astaghfiruka lima la a'lam.",
+      "meaning": {
+        "en": "O Allah, I seek refuge in You from knowingly associating anything with You, and I seek Your forgiveness for what I do unknowingly."
+      },
+      "source": {
+        "ar": "رواه البخاري في الأدب المفرد (716)، وأحمد (19606)، وصححه الألباني في صحيح الأدب المفرد (551)، وأورده ابن القيم في بدائع الفوائد",
+        "en": "Al-Bukhari in Al-Adab al-Mufrad (716), Ahmad (19606) (Sahih per Al-Albani), Ibn al-Qayyim in Bada'i al-Fawa'id"
+      },
+      "virtue": {
+        "ar": "علّمه النبي ﷺ لأبي بكر الصديق رضي الله عنه ليذهب عنه الشرك قليله وكثيره، ظاهره وخفيّه.",
+        "en": "Taught by the Prophet ﷺ to Abu Bakr as-Siddiq (may Allah be pleased with him) to remove minor and major, apparent and hidden shirk."
+      }
+    },
+    {
+      "id": 1058,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu, yuhyi wa yumitu, wa Huwa 'ala kulli shay'in qadir.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, He gives life and causes death, and He is over all things omnipotent."
+      },
+      "source": {
+        "ar": "رواه الترمذي (3474 و3534)، وأحمد (17990)، والنسائي في عمل اليوم والليلة (126)، وحسّنه الترمذي وابن حجر والألباني لغيره في صحيح الترغيب (477)",
+        "en": "At-Tirmidhi (3474, 3534), Ahmad (17990), An-Nasa'i in 'Amal al-Yawm wal-Laylah (126) (graded Hasan li-ghayrih by At-Tirmidhi, Ibn Hajar & Al-Albani in Sahih at-Targhib 477)"
+      },
+      "virtue": {
+        "ar": "تُقال فور السلام من صلاة المغرب قبل أن يتكلم؛ كتب الله له عشر حسنات، ومحا عنه عشر سيئات، ورفع له عشر درجات، وبعث الله له حرساً يحفظونه من الشيطان الرجيم ومن كل مكروه حتى يصبح.",
+        "en": "Said immediately after Maghrib prayer before speaking; Allah writes 10 good deeds, erases 10 sins, raises 10 degrees, and sends guards protecting him from Satan and all harm until morning."
+      }
+    },
+    {
+      "id": 1059,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "سُبْحَانَ اللهِ وَبِحَمْدِهِ.",
+      "transliteration": "Subhanallahi wa bi-hamdih.",
+      "meaning": {
+        "en": "Glory and praise be to Allah."
+      },
+      "source": {
+        "ar": "رواه مسلم بنص المساء والصباح (2692)، والبخاري (6405)، وجاء بلفظ «سبحان الله العظيم وبحمده» عند أبي داود (5091) وصححه الألباني",
+        "en": "Sahih Muslim (2692), Sahih al-Bukhari (6405), Abu Dawud (5091)"
+      },
+      "virtue": {
+        "ar": "مَن قال حين يصبح وحين يمسي: سبحان الله وبحمده مائة مرة، لم يأتِ أحد يوم القيامة بأفضل مما جاء به إلا أحد قال مثل ما قال أو زاد عليه، وحُطّت خطاياه وإن كانت مثل زبد البحر.",
+        "en": "Whoever says it 100 times in the morning and evening, none will bring anything better on the Day of Resurrection except one who said the same or more, and his sins are forgiven even if like sea foam."
+      }
+    },
+    {
+      "id": 1060,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "سُبْحَانَ اللَّهِ.",
+      "transliteration": "Subhanallah.",
+      "meaning": {
+        "en": "Glory be to Allah."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (578) والسنن الكبرى (10657)، وحسّنه المنذري والألباني في صحيح الترغيب (658)، وأصل تفضيل التسبيح مائة في مسلم (2698)",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (578) & Al-Kubra (10657 - graded Hasan in Sahih at-Targhib 658), Sahih Muslim (2698)"
+      },
+      "virtue": {
+        "ar": "مَن قال «سبحان الله» مائة مرة قبل طلوع الشمس وقبل غروبها، كانت أفضل من مائة بَدَنة (ناقة) تُهدى في سبيل الله؛ وفي حديث مسلم (2698): يُكتب لمن سبّح مائة تسبيحة ألف حسنة أو يُحط عنه ألف خطيئة.",
+        "en": "Whoever says 'Subhanallah' 100 times before sunrise and before sunset, it is better than 100 camels sacrificed in Allah's cause, and 1,000 good deeds are recorded or 1,000 sins erased."
+      }
+    },
+    {
+      "id": 1061,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "الْحَمْدُ لِلَّهِ.",
+      "transliteration": "Alhamdulillah.",
+      "meaning": {
+        "en": "All praise is for Allah."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (578) والسنن الكبرى (10657)، وحسّنه المنذري والألباني في صحيح الترغيب (658)",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (578) & Al-Kubra (10657 - graded Hasan by Al-Mundhiri & Al-Albani in Sahih at-Targhib 658)"
+      },
+      "virtue": {
+        "ar": "مَن قال «الحمد لله» مائة مرة قبل طلوع الشمس وقبل غروبها، كانت أفضل من مائة فرس يُحمل عليها في سبيل الله.",
+        "en": "Whoever says 'Alhamdulillah' 100 times before sunrise and before sunset, it is better than 100 horses outfitted in the cause of Allah."
+      }
+    },
+    {
+      "id": 1062,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "اللَّهُ أَكْبَرُ.",
+      "transliteration": "Allahu Akbar.",
+      "meaning": {
+        "en": "Allah is the Greatest."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (578) والسنن الكبرى (10657)، وحسّنه المنذري والألباني في صحيح الترغيب (658)",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (578) & Al-Kubra (10657 - graded Hasan by Al-Mundhiri & Al-Albani in Sahih at-Targhib 658)"
+      },
+      "virtue": {
+        "ar": "مَن قال «الله أكبر» مائة مرة قبل طلوع الشمس وقبل غروبها، كانت أفضل من عتق مائة رقبة.",
+        "en": "Whoever says 'Allahu Akbar' 100 times before sunrise and before sunset, it is better than freeing 100 slaves."
+      }
+    },
+    {
+      "id": 1063,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent."
+      },
+      "source": {
+        "ar": "متفق عليه: البخاري (3293 و6403) ومسلم (2691)؛ وثبت قولها عشر مرات مساءً عند أبي داود (5077) وأحمد (8719) والنسائي في عمل اليوم والليلة (580) وصححه الألباني",
+        "en": "Sahih al-Bukhari (3293, 6403) & Sahih Muslim (2691); saying it 10 times in the evening in Abu Dawud (5077), Ahmad (8719) & An-Nasa'i in 'Amal al-Yawm wal-Laylah (580)"
+      },
+      "virtue": {
+        "ar": "كانت له عدل عشر رقاب، وكُتبت له مائة حسنة، ومُحيت عنه مائة سيئة، ومن قالها عشراً حين يمسي بعث الله له مَسلَحة (ملائكة يحرسونه) من الشيطان حتى يصبح.",
+        "en": "Equals freeing 10 slaves with 100 good deeds recorded and 100 sins erased; saying it 10 times in the evening grants guarding angels from Satan until morning."
+      }
+    },
+    {
+      "id": 1064,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 100,
+      "arabic_text": "أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ.",
+      "transliteration": "Astaghfirullaha wa atubu ilayh.",
+      "meaning": {
+        "en": "I seek the forgiveness of Allah and repent unto Him."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2702)، والبخاري بلفظ أكثر من سبعين مرة (6307)",
+        "en": "Sahih Muslim (2702), Sahih al-Bukhari (6307)"
+      },
+      "virtue": {
+        "ar": "محو الذنوب والخطايا التي عَرضت في النهار، والاقتداء بالنبي ﷺ في كثرة استغفاره وتوبته.",
+        "en": "Erasing sins committed during the day and following the Sunnah of the Prophet ﷺ in abundant repentance."
+      }
+    },
+    {
+      "id": 1065,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "open",
+      "count": 0,
+      "arabic_text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+      "transliteration": "La hawla wa la quwwata illa billah.",
+      "meaning": {
+        "en": "There is no might nor power except with Allah."
+      },
+      "source": {
+        "ar": "متفق عليه: رواه البخاري (4205) ومسلم (2704)، وأمر النبي ﷺ بالإكثار منها في مسند أحمد (8400) وصحيح ابن حبان (821)",
+        "en": "Sahih al-Bukhari (4205), Sahih Muslim (2704), Musnad Ahmad (8400), Sahih Ibn Hibban (821)"
+      },
+      "virtue": {
+        "ar": "كنز من كنوز الجنة، وباب عظيم للإعانة والتبرؤ من الحول والقوة إلا بالله (ذكر مطلق للإكثار منه دون تقييد بعدد).",
+        "en": "A treasure from the treasures of Paradise and a gateway to divine assistance (unrestricted remembrance without a fixed number)."
+      }
+    },
+    {
+      "id": 1066,
+      "category_id": 1,
+      "sub_category_id": 103,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "open",
+      "count": 10,
+      "arabic_text": "اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ.",
+      "transliteration": "Allahumma salli wa sallim wa barik 'ala nabiyyina Muhammad.",
+      "meaning": {
+        "en": "O Allah, send prayers, peace, and blessings upon our Prophet Muhammad."
+      },
+      "source": {
+        "ar": "أصل فضل الصلاة على النبي ﷺ في صحيح مسلم (384 و408) والنسائي (1297)",
+        "en": "Sahih Muslim (384, 408), An-Nasa'i (1297)"
+      },
+      "virtue": {
+        "ar": "مَن صلى على النبي ﷺ صلاة واحدة صلى الله عليه بها عشراً، وحطّ عنه عشر خطيئات، ورفعه عشر درجات.",
+        "en": "Whoever sends blessings upon the Prophet ﷺ once, Allah sends blessings upon him tenfold, erases ten sins, and raises him ten degrees."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: أصل الإكثار من الصلاة على النبي ﷺ ثابت في الصحيحين، أما حديث أبي الدرداء في تقييدها بعشر مرات حين يصبح وحين يمسي لإدراك الشفاعة فرواه الطبراني وفي إسناده انقطاع بين خالد بن معدان وأبي الدرداء كما حققه الألباني في ضعيف الترغيب (397)، وأكمل الصيغ هي الصلاة الإبراهيمية الثابتة في الصحيحين.",
+        "en": "Verification note: Sending abundant blessings upon the Prophet ﷺ is established in Sahih Muslim; however, the specific narration restricting it to 10 times morning and evening in At-Tabarani has a disconnected chain (Da'if at-Targhib 397). The most complete wording is As-Salah Al-Ibrahimiyyah."
+      }
+    },
+    {
+      "id": 1067,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ.",
+      "transliteration": "Alhamdulillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur.",
+      "meaning": {
+        "en": "All praise is for Allah Who gave us life after having taken it from us, and unto Him is the resurrection."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (6312 و6324) ومسلم (2711) من حديث حذيفة وأبي ذر والبراء رضي الله عنهم",
+        "en": "Sahih al-Bukhari (6312, 6324) & Sahih Muslim (2711)"
+      },
+      "virtue": {
+        "ar": "حمدُ الله على ردّ الروح بعد قبضها في الموتة الصغرى (النوم)، وتذكّر البعث والنشور يوم القيامة.",
+        "en": "Praising Allah for returning the soul after sleep (the minor death) and remembering the Resurrection."
+      }
+    },
+    {
+      "id": 1068,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لِي بِذِكْرِهِ.",
+      "transliteration": "Alhamdulillahil-ladhi 'afani fi jasadi, wa radda 'alayya ruhi, wa adhina li bi-dhikrih.",
+      "meaning": {
+        "en": "All praise is for Allah Who restored health to my body, returned my soul to me, and permitted me to remember Him."
+      },
+      "source": {
+        "ar": "رواه الترمذي (3401)، والنسائي في عمل اليوم والليلة (871) والسنن الكبرى (10722)، وحسّنه ابن حجر والألباني، وأورده ابن تيمية في الكلم الطيب وابن القيم في الوابل الصيب",
+        "en": "At-Tirmidhi (3401), An-Nasa'i in 'Amal al-Yawm wal-Laylah (871) & Al-Kubra (10722) (graded Hasan by Ibn Hajar & Al-Albani), Ibn Taymiyyah & Ibn al-Qayyim"
+      },
+      "virtue": {
+        "ar": "الجمع بين شكر نعمة العافية البدنية، ونعمة الحياة، وأعظم النعم وهي توفيق الله للعبد أن يذكره.",
+        "en": "Combining gratitude for physical health, life, and the greatest blessing: being enabled to remember Allah."
+      }
+    },
+    {
+      "id": 1069,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، الْحَمْدُ لِلَّهِ، وَسُبْحَانَ اللَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ. اللَّهُمَّ اغْفِرْ لِي.",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir. Alhamdulillah, wa Subhanallah, wa la ilaha illallah, wallahu Akbar, wa la hawla wa la quwwata illa billah. Allahummaghfir li.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent. All praise is for Allah, glory be to Allah, none has the right to be worshipped except Allah, Allah is the Greatest, and there is no might nor power except with Allah. O Allah, forgive me."
+      },
+      "source": {
+        "ar": "رواه البخاري في صحيحه (1154) من حديث عبادة بن الصامت رضي الله عنه",
+        "en": "Sahih al-Bukhari (1154)"
+      },
+      "virtue": {
+        "ar": "مَن تعارَّ (استيقظ) من الليل فقالها، ثم قال: «اللهم اغفر لي» أو دعا بما شاء استُجيب له، فإن توضأ وصلى قُبلت صلاته.",
+        "en": "Whoever wakes up at night and says this, then says 'O Allah, forgive me' or makes any supplication, will be answered; and if he performs ablution and prays, his prayer will be accepted."
+      }
+    },
+    {
+      "id": 1070,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللَّهُ الْوَاحِدُ الْقَهَّارُ، رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا الْعَزِيزُ الْغَفَّارُ.",
+      "transliteration": "La ilaha illallahul-Wahidul-Qahhar, Rabbus-samawati wal-ardi wa ma baynahumal-'Azizul-Ghaffar.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah, the One, the Prevailing, Lord of the heavens and the earth and whatever is between them, the Exalted in Might, the Perpetual Forgiver."
+      },
+      "source": {
+        "ar": "رواه النسائي في عمل اليوم والليلة (869) والسنن الكبرى (10700)، وابن حبان (5531)، والحاكم (1980) وصححه ووافقه الذهبي والألباني",
+        "en": "An-Nasa'i in 'Amal al-Yawm wal-Laylah (869) & Al-Kubra (10700), Ibn Hibban (5531), Al-Hakim (1980 - Sahih per Adh-Dhahabi & Al-Albani)"
+      },
+      "virtue": {
+        "ar": "كان النبي ﷺ يقوله إذا تقلّب من الليل (من شق إلى شق)، وفيه توحيد الله بأسماء القهر والعزة والمغفرة.",
+        "en": "Recited by the Prophet ﷺ when turning over from side to side during the night."
+      }
+    },
+    {
+      "id": 1071,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n﴿إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ (190) الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ (191) رَبَّنَا إِنَّكَ مَن تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ ۖ وَمَا لِلظَّالِمِينَ مِنْ أَنصَارٍ (192) رَّبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا ۚ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ (193) رَبَّنَا وَآتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ ۗ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ (194) فَاسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَىٰ ۖ بَعْضُكُم مِّن بَعْضٍ ۖ فَالَّذِينَ هَاجَرُوا وَأُخْرِجُوا مِن دِيَارِهِمْ وَأُوذُوا فِي سَبِيلِي وَقَاتَلُوا وَقُتِلُوا لَأُكَفِّرَنَّ عَنْهُمْ سَيِّئَاتِهِمْ وَلَأُدْخِلَنَّهُمْ جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ ثَوَابًا مِّنْ عِندِ اللَّهِ ۗ وَاللَّهُ عِندَهُ حُسْنُ الثَّوَابِ (195) لَا يَغُرَّنَّكَ تَقَلُّبُ الَّذِينَ كَفَرُوا فِي الْبِلَادِ (196) مَتَاعٌ قَلِيلٌ ثُمَّ مَأْوَاهُمْ جَهَنَّمُ ۚ وَبِئْسَ الْمِهَادُ (197) لَٰكِنِ الَّذِينَ اتَّقَوْا رَبَّهُمْ لَهُمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا نُزُلًا مِّنْ عِندِ اللَّهِ ۗ وَمَا عِندَ اللَّهِ خَيْرٌ لِّلْأَبْرَارِ (198) وَإِنَّ مِنْ أَهْلِ الْكِتَابِ لَمَن يُؤْمِنُ بِاللَّهِ وَمَا أُنزِلَ إِلَيْكُمْ وَمَا أُنزِلَ إِلَيْهِمْ خَاشِعِينَ لِلَّهِ لَا يَشْتَرُونَ بِآيَاتِ اللَّهِ ثَمَنًا قَلِيلًا ۗ أُولَٰئِكَ لَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ ۗ إِنَّ اللَّهَ سَرِيعُ الْحِسَابِ (199) يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ (200)﴾ [آل عمران: 190-200]",
+      "transliteration": "A'udhu billahi minash-shaytanir-rajim. Inna fi khalqis-samawati wal-ardi wakhtilafil-layli wan-nahari la-ayatil-li-ulil-albab. Alladhina yadhkurunallaha qiyaman wa qu'udan wa 'ala junubihim wa yatafakkaruna fi khalqis-samawati wal-ard, Rabbana ma khalaqta hadha batilan Subhanaka faqina 'adhaban-nar. Rabbana innaka man tudkhilin-nara faqad akhzaytah, wa ma lidh-dhalimina min ansar. Rabbana innana sami'na munadiyan yunadi lil-imani an aminu bi-Rabbikum fa-amanna, Rabbana faghfir lana dhunubana wa kaffir 'anna sayyi'atina wa tawaffana ma'al-abrar. Rabbana wa atina ma wa'adtana 'ala rusulika wa la tukhzina yawmal-qiyamah, innaka la tukhliful-mi'ad. Fastajaba lahum Rabbuhum anni la udi'u 'amala 'amilim-minkum min dhakarin aw untha ba'dukum min ba'd, falladhina hajaru wa ukhriju min diyarihim wa udhu fi sabili wa qatalu wa qutilu la-ukaffiranna 'anhum sayyi'atihim wa la-udkhilannahum jannatin tajri min tahtihal-anharu thawabam-min 'indillah, wallahu 'indahu husnuth-thawab. La yaghurrannaka taqallubul-ladhina kafaru fil-bilad. Mata'un qalilun thumma ma'wahum Jahannamu wa bi'sal-mihad. Lakinil-ladhinat-taqaw Rabbahum lahum jannatun tajri min tahtihal-anharu khalidina fiha nuzulam-min 'indillah, wa ma 'indallahi khayrul-lil-abrar. Wa inna min Ahlil-Kitabi laman yu'minu billahi wa ma unzila ilaykum wa ma unzila ilayhim khashi'ina lillahi la yashtaruna bi-ayatillahi thamanan qalila, ula'ika lahum ajruhum 'inda Rabbihim, innallaha sari'ul-hisab. Ya ayyuhal-ladhina amanus-biru wa sabiru wa rabitu wat-taqullaha la'allakum tuflihun.",
+      "meaning": {
+        "en": "I seek refuge in Allah from the accursed Satan. Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding — who remember Allah while standing or sitting or lying on their sides and give thought to the creation of the heavens and the earth, saying: Our Lord, You did not create this aimlessly; exalted are You above such a thing; then protect us from the punishment of the Fire. Our Lord, indeed whoever You admit to the Fire — You have disgraced him, and for the wrongdoers there are no helpers. Our Lord, indeed we have heard a caller calling to faith, saying: Believe in your Lord, and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die among the righteous. Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in Your promise. And their Lord responded to them: Never will I allow to be lost the work of any worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed — I will surely remove from them their misdeeds, and I will surely admit them to gardens beneath which rivers flow as a reward from Allah, and Allah has with Him the best reward. Be not deceived by the uninhibited movement of the disbelievers throughout the land. It is but a small enjoyment; then their final refuge is Hell, and wretched is the resting place. But those who feared their Lord will have gardens beneath which rivers flow, abiding eternally therein, as accommodation from Allah. And that which is with Allah is best for the righteous. And indeed, among the People of the Scripture are those who believe in Allah and what was revealed to you and what was revealed to them, being humbly submissive to Allah. They do not exchange the verses of Allah for a small price. Those will have their reward with their Lord. Indeed, Allah is swift in account. O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful. (Surah Ali 'Imran 3:190-200)"
+      },
+      "source": {
+        "ar": "سورة آل عمران (190-200) — متفق عليه؛ رواه البخاري (183 و4569) ومسلم (763) من حديث ابن عباس رضي الله عنهما",
+        "en": "Surah Ali 'Imran (3:190-200) — Sahih al-Bukhari (183, 4569) & Sahih Muslim (763)"
+      },
+      "virtue": {
+        "ar": "فعل النبي ﷺ الثابت في الصحيحين حين استيقظ ومسح النوم عن وجهه بيده ونظر إلى السماء وتلا هذه الآيات الخواتيم الجامعات للتفكر والدعاء.",
+        "en": "The authentic practice of the Prophet ﷺ upon waking up, wiping sleep from his face with his hand, looking toward the sky, and reciting these concluding verses."
+      }
+    },
+    {
+      "id": 1072,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "اللَّهُ أَكْبَرُ.",
+      "transliteration": "Allahu Akbar.",
+      "meaning": {
+        "en": "Allah is the Greatest (10 times upon rising at night for Tahajjud)."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5085 و766)، والنسائي (1617)، وابن ماجه (1356)، وأحمد (25102)، وصححه الألباني",
+        "en": "Abu Dawud (5085, 766), An-Nasa'i (1617), Ibn Majah (1356), Ahmad (25102) (Sahih)"
+      },
+      "virtue": {
+        "ar": "من هدي النبي ﷺ الثابت إذا هبّ (قام) من الليل وقبل افتتاح قيام الليل.",
+        "en": "From the authentic practice of the Prophet ﷺ upon rising at night before beginning night prayer."
+      }
+    },
+    {
+      "id": 1073,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "الْحَمْدُ لِلَّهِ.",
+      "transliteration": "Alhamdulillah.",
+      "meaning": {
+        "en": "All praise is for Allah (10 times upon rising at night for Tahajjud)."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5085 و766)، والنسائي (1617)، وابن ماجه (1356)، وأحمد (25102)، وصححه الألباني",
+        "en": "Abu Dawud (5085, 766), An-Nasa'i (1617), Ibn Majah (1356), Ahmad (25102) (Sahih)"
+      },
+      "virtue": {
+        "ar": "من هدي النبي ﷺ الثابت إذا هبّ (قام) من الليل وقبل افتتاح قيام الليل.",
+        "en": "From the authentic practice of the Prophet ﷺ upon rising at night before beginning night prayer."
+      }
+    },
+    {
+      "id": 1074,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.",
+      "transliteration": "Subhanallahi wa bi-hamdih.",
+      "meaning": {
+        "en": "Glory and praise be to Allah (10 times upon rising at night for Tahajjud)."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5085 و766)، والنسائي (1617)، وابن ماجه (1356)، وأحمد (25102)، وصححه الألباني",
+        "en": "Abu Dawud (5085, 766), An-Nasa'i (1617), Ibn Majah (1356), Ahmad (25102) (Sahih)"
+      },
+      "virtue": {
+        "ar": "من هدي النبي ﷺ الثابت إذا هبّ (قام) من الليل وقبل افتتاح قيام الليل.",
+        "en": "From the authentic practice of the Prophet ﷺ upon rising at night before beginning night prayer."
+      }
+    },
+    {
+      "id": 1075,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ.",
+      "transliteration": "Subhanal-Malikil-Quddus.",
+      "meaning": {
+        "en": "Glory be to the Sovereign, the Most Holy (10 times upon rising at night for Tahajjud)."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5085 و766)، والنسائي (1617)، وابن ماجه (1356)، وأحمد (25102)، وصححه الألباني",
+        "en": "Abu Dawud (5085, 766), An-Nasa'i (1617), Ibn Majah (1356), Ahmad (25102) (Sahih)"
+      },
+      "virtue": {
+        "ar": "من هدي النبي ﷺ الثابت إذا هبّ (قام) من الليل وقبل افتتاح قيام الليل.",
+        "en": "From the authentic practice of the Prophet ﷺ upon rising at night before beginning night prayer."
+      }
+    },
+    {
+      "id": 1076,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "أَسْتَغْفِرُ اللَّهَ.",
+      "transliteration": "Astaghfirullah.",
+      "meaning": {
+        "en": "I seek Allah's forgiveness (10 times upon rising at night for Tahajjud)."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5085 و766)، والنسائي (1617)، وابن ماجه (1356)، وأحمد (25102)، وصححه الألباني",
+        "en": "Abu Dawud (5085, 766), An-Nasa'i (1617), Ibn Majah (1356), Ahmad (25102) (Sahih)"
+      },
+      "virtue": {
+        "ar": "من هدي النبي ﷺ الثابت إذا هبّ (قام) من الليل وقبل افتتاح قيام الليل.",
+        "en": "From the authentic practice of the Prophet ﷺ upon rising at night before beginning night prayer."
+      }
+    },
+    {
+      "id": 1077,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللَّهُ.",
+      "transliteration": "La ilaha illallah.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah (10 times upon rising at night for Tahajjud)."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5085 و766)، والنسائي (1617)، وابن ماجه (1356)، وأحمد (25102)، وصححه الألباني",
+        "en": "Abu Dawud (5085, 766), An-Nasa'i (1617), Ibn Majah (1356), Ahmad (25102) (Sahih)"
+      },
+      "virtue": {
+        "ar": "من هدي النبي ﷺ الثابت إذا هبّ (قام) من الليل وقبل افتتاح قيام الليل.",
+        "en": "From the authentic practice of the Prophet ﷺ upon rising at night before beginning night prayer."
+      }
+    },
+    {
+      "id": 1078,
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "repeated",
+      "count": 10,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ ضِيقِ الدُّنْيَا وَضِيقِ يَوْمِ الْقِيَامَةِ.",
+      "transliteration": "Allahumma inni a'udhu bika min diqid-dunya wa diqi yawmil-qiyamah.",
+      "meaning": {
+        "en": "O Allah, I seek refuge in You from the distress of this world and the distress of the Day of Resurrection (10 times upon rising at night for Tahajjud)."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5085 و766)، والنسائي (1617 و5535)، وابن ماجه (1356)، وأحمد (25102)، وصححه الألباني",
+        "en": "Abu Dawud (5085, 766), An-Nasa'i (1617, 5535), Ibn Majah (1356), Ahmad (25102) (Sahih)"
+      },
+      "virtue": {
+        "ar": "ختام أذكار الهبوب من الليل؛ لتفريج ضيق الصدر وضيق الدنيا والآخرة.",
+        "en": "Conclusion of the night-rising remembrances, relieving worldly and hereafter distress."
+      }
+    },
+    {
+      "id": 1079,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ هُوَ اللَّهُ أَحَدٌ (1) اللَّهُ الصَّمَدُ (2) لَمْ يَلِدْ وَلَمْ يُولَدْ (3) وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ (4)﴾ [الإخلاص: 1-4]\n\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ (1) مِن شَرِّ مَا خَلَقَ (2) وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ (3) وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ (4) وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ (5)﴾ [الفلق: 1-5]\n\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ (1) مَلِكِ النَّاسِ (2) إِلَٰهِ النَّاسِ (3) مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ (4) الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ (5) مِنَ الْجِنَّةِ وَالنَّاسِ (6)﴾ [الناس: 1-6]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul Huwallahu Ahad, Allahus-Samad, lam yalid wa lam yulad, wa lam yakun lahu kufuwan ahad. Bismillahir-Rahmanir-Rahim. Qul a'udhu bi-Rabbil-falaq, min sharri ma khalaq, wa min sharri ghasiqin idha waqab, wa min sharrin-naffathati fil-'uqad, wa min sharri hasidin idha hasad. Bismillahir-Rahmanir-Rahim. Qul a'udhu bi-Rabbin-nas, Malikin-nas, Ilahin-nas, min sharril-waswasil-khannas, alladhi yuwaswisu fi sudurin-nas, minal-jinnati wan-nas.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent. (Surah Al-Ikhlas 112:1-4)\n\nIn the name of Allah, the Entirely Merciful, the Especially Merciful. Say: I seek refuge in the Lord of daybreak, from the evil of that which He created, and from the evil of darkness when it settles, and from the evil of the blowers in knots, and from the evil of an envier when he envies. (Surah Al-Falaq 113:1-5)\n\nIn the name of Allah, the Entirely Merciful, the Especially Merciful. Say: I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer who whispers into the breasts of mankind, from among the jinn and mankind. (Surah An-Nas 114:1-6)"
+      },
+      "source": {
+        "ar": "رواه البخاري في صحيحه (5017) من حديث عائشة رضي الله عنها",
+        "en": "Sahih al-Bukhari (5017) narrated by Aisha (may Allah be pleased with her)"
+      },
+      "virtue": {
+        "ar": "الصفة والفضل: يجمع كفّيه ثم ينفث فيهما (نفثاً لطيفاً بلا ريق)، ويقرأ فيهما السور الثلاث، ثم يمسح بهما ما استطاع من جسده، يبدأ بهما على رأسه ووجهه وما أقبل من جسده، يفعل ذلك ثلاث مرات؛ وهو تحصين للجسد كله طوال الليل، وكان النبي ﷺ يواظب عليه كل ليلة في صحته ومرضه.",
+        "en": "Method & Virtue: Cup both palms together, blow gently into them, recite the three Surahs, then wipe over as much of the body as possible, starting with the head, face, and front of the body, repeating this three times. It provides comprehensive protection throughout the night, and the Prophet ﷺ practiced it every single night."
+      }
+    },
+    {
+      "id": 1080,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾ [البقرة: 255]",
+      "transliteration": "A'udhu billahi minash-shaytanir-rajim. Allahu la ilaha illa Huwal-Hayyul-Qayyum, la ta'khudhuhu sinatun wa la nawm, lahu ma fis-samawati wa ma fil-ard, man dhal-ladhi yashfa'u 'indahu illa bi-idhnih, ya'lamu ma bayna aydihim wa ma khalfahum, wa la yuhituna bi-shay'in min 'ilmihi illa bima sha', wasi'a Kursiyyuhus-samawati wal-ard, wa la ya'uduhu hifdhuhuma, wa Huwal-'Aliyyul-'Adhim.",
+      "meaning": {
+        "en": "I seek refuge in Allah from the accursed Satan. Allah — there is no deity worthy of worship except Him, the Ever-Living, the All-Sustaining. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great. (Surah Al-Baqarah 2:255)"
+      },
+      "source": {
+        "ar": "سورة البقرة (255) — رواه البخاري في صحيحه معلقاً بصيغة الجزم (2311) ووصله النسائي في عمل اليوم والليلة (959)، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Surah Al-Baqarah (2:255) — Sahih al-Bukhari (2311), An-Nasa'i in 'Amal al-Yawm wal-Laylah (959), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "مَن قرأها إذا أوى إلى فراشه لم يزل عليه من الله حافظ، ولا يقربه شيطان حتى يصبح.",
+        "en": "Whoever recites it upon going to bed will continuously have a guardian from Allah over him, and no devil will approach him until morning."
+      }
+    },
+    {
+      "id": 1081,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n﴿آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ (285) لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ (286)﴾ [البقرة: 285-286]",
+      "transliteration": "A'udhu billahi minash-shaytanir-rajim. Amanar-Rasulu bima unzila ilayhi mir-Rabbihi wal-mu'minun, kullun amana billahi wa mala'ikatihi wa kutubihi wa rusulih, la nufarriqu bayna ahadim-mir-rusulih, wa qalu sami'na wa ata'na ghufranaka Rabbana wa ilaykal-masir. La yukallifullahu nafsan illa wus'aha, laha ma kasabat wa 'alayha maktasabat, Rabbana la tu'akhidhna in nasina aw akhta'na, Rabbana wa la tahmil 'alayna isran kama hamaltahu 'alal-ladhina min qablina, Rabbana wa la tuhammilna ma la taqata lana bih, wa'fu 'anna waghfir lana warhamna, Anta Mawlana fansurna 'alal-qawmil-kafirin.",
+      "meaning": {
+        "en": "I seek refuge in Allah from the accursed Satan. The Messenger has believed in what was revealed to him from his Lord, and so have the believers. All of them have believed in Allah and His angels and His books and His messengers, saying: We make no distinction between any of His messengers. And they say: We hear and we obey. We seek Your forgiveness, our Lord, and to You is the final destination. Allah does not charge a soul except within its capacity. It will have the consequence of what good it has gained, and it will bear the consequence of what evil it has earned. Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our Protector, so give us victory over the disbelieving people. (Surah Al-Baqarah 2:285-286)"
+      },
+      "source": {
+        "ar": "سورة البقرة (285-286) — متفق عليه؛ رواه البخاري (5008 و5009) ومسلم (807)",
+        "en": "Surah Al-Baqarah (2:285-286) — Sahih al-Bukhari (5008, 5009) & Sahih Muslim (807)"
+      },
+      "virtue": {
+        "ar": "مَن قرأ بالآيتين من آخر سورة البقرة في ليلة كفتاه (من كل سوء وآفة وشر، أو كفتاه عن قيام الليل).",
+        "en": "Whoever recites the last two verses of Surah Al-Baqarah at night, they will suffice him against all harm or suffice him for night prayer."
+      }
+    },
+    {
+      "id": 1082,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "quran",
+      "authenticity": {
+        "ar": "القرآن الكريم",
+        "en": "Holy Quran"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلْ يَا أَيُّهَا الْكَافِرُونَ (1) لَا أَعْبُدُ مَا تَعْبُدُونَ (2) وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ (3) وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ (4) وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ (5) لَكُمْ دِينُكُمْ وَلِيَ دِينِ (6)﴾ [الكافرون: 1-6]",
+      "transliteration": "Bismillahir-Rahmanir-Rahim. Qul ya ayyuhal-kafirun, la a'budu ma ta'budun, wa la antum 'abiduna ma a'bud, wa la ana 'abidum-ma 'abadtum, wa la antum 'abiduna ma a'bud, lakum dinukum wa liya din.",
+      "meaning": {
+        "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. Say: O disbelievers, I do not worship what you worship. Nor are you worshippers of what I worship. Nor will I be a worshipper of what you worship. Nor will you be worshippers of what I worship. For you is your religion, and for me is my religion. (Surah Al-Kafirun 109:1-6)"
+      },
+      "source": {
+        "ar": "سورة الكافرون — رواه أبو داود (5055)، والترمذي (3403)، وأحمد (23828)، وابن حبان (791)، وصححه ابن حجر والألباني، وأورده ابن القيم في زاد المعاد",
+        "en": "Surah Al-Kafirun — Abu Dawud (5055), At-Tirmidhi (3403), Ahmad (23828), Ibn Hibban (791) (Sahih per Ibn Hajar & Al-Albani), Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "قال ﷺ: «إِذَا أَخَذْتَ مَضْجَعَكَ مِنَ اللَّيْلِ فَاقْرَأْ {قُلْ يَا أَيُّهَا الْكَافِرُونَ} ثُمَّ نَمْ عَلَى خَاتِمَتِهَا؛ فَإِنَّهَا بَرَاءَةٌ مِنَ الشِّرْكِ».",
+        "en": "The Prophet ﷺ said: 'Recite Qul ya ayyuhal-kafirun, then sleep upon its conclusion, for it is a disavowal of polytheism.'"
+      }
+    },
+    {
+      "id": 1083,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "none",
+      "count": 0,
+      "surah_links": [
+        "isra",
+        "sajdah",
+        "zumar",
+        "mulk"
+      ],
+      "arabic_text": "قِرَاءَةُ السُّوَرِ الثَّابِتَةِ قَبْلَ النَّوْمِ: سُورَةِ السَّجْدَةِ، وَسُورَةِ الْمُلْكِ، وَسُورَةِ الْإِسْرَاءِ (بَنِي إِسْرَائِيلَ)، وَسُورَةِ الزُّمَرِ.",
+      "transliteration": "Qira'atus-suwarith-thabitati qablan-nawm: Suratis-Sajdah, wa Suratil-Mulk, wa Suratil-Isra' (Bani Isra'il), wa Suratiz-Zumar.",
+      "meaning": {
+        "en": "Reciting the authentically established Surahs before sleeping: Surah As-Sajdah (32), Surah Al-Mulk (67), Surah Al-Isra (17), and Surah Az-Zumar (39)."
+      },
+      "source": {
+        "ar": "رواه أحمد (14659 و24757)، والترمذي (2892 و2920)، والنسائي في عمل اليوم والليلة (707 و709)، وحسّن حديث الزمر والإسراء ابن حجر وصححهما الألباني في الصحيحة (585 و641)",
+        "en": "Ahmad (14659, 24757), At-Tirmidhi (2892, 2920), An-Nasa'i in 'Amal al-Yawm wal-Laylah (707, 709) (As-Sahihah 585, 641)"
+      },
+      "virtue": {
+        "ar": "كان النبي ﷺ لا ينام حتى يقرأ (السجدة) و(الملك) — وهي المانعة المنجية من عذاب القبر — وكان لا ينام حتى يقرأ (بني إسرائيل) و(الزمر).",
+        "en": "The Prophet ﷺ would not sleep until he recited As-Sajdah and Al-Mulk (which protects from the torment of the grave), as well as Al-Isra and Az-Zumar."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: هذه السور هي الثابتة قبل النوم؛ أما ما اشتهر من المداومة كل ليلة على قراءة سورة (الواقعة) للأمن من الفقر، أو سورة (يس)، أو سورة (الدخان)، فلم يصح في تخصيصها قبل النوم حديث عن النبي ﷺ كما حققه ابن حجر والألباني وغيرهما.",
+        "en": "Verification note: Only these Surahs are authentically established before sleep; widespread narrations prescribing nightly recitation of Surah Al-Waqi'ah (against poverty), Surah Ya-Sin, or Surah Ad-Dukhan before sleeping are weak and unauthentic."
+      }
+    },
+    {
+      "id": 1084,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ.",
+      "transliteration": "Bismika Rabbi wada'tu janbi, wa bika arfa'uh, fa-in amsakta nafsi farhamha, wa in arsaltaha fahfadhha bima tahfadhu bihi 'ibadakas-salihin.",
+      "meaning": {
+        "en": "In Your name, my Lord, I lie down, and in Your name I rise; so if You should take my soul then have mercy upon it, and if You should return it then protect it as You protect Your righteous servants."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (6320) ومسلم (2714) من حديث أبي هريرة رضي الله عنه",
+        "en": "Sahih al-Bukhari (6320) & Sahih Muslim (2714)"
+      },
+      "virtue": {
+        "ar": "يُقال إذا أوى إلى فراشه بعد نفضه بداخلة إزاره والتسمية؛ لسؤال الله الرحمة إن قُبضت الروح في تلك الليلة، والحفظ مع الصالحين إن أُرسلت للحياة.",
+        "en": "Recited upon lying down after dusting off the bed; asking Allah for mercy if the soul is taken that night, and divine protection alongside the righteous if returned to life."
+      }
+    },
+    {
+      "id": 1085,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ أَنْتَ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ.",
+      "transliteration": "Allahumma Anta khalaqta nafsi wa Anta tawaffaha, laka mamatuha wa mahyaha, in ahyaytaha fahfadhha, wa in amattaha faghfir laha, Allahumma inni as'alukal-'afiyah.",
+      "meaning": {
+        "en": "O Allah, You created my soul and You take it back; unto You belongs its death and its life. If You keep it alive, protect it, and if You cause it to die, forgive it. O Allah, I ask You for well-being."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2712)، وأحمد (5498)، والنسائي في عمل اليوم والليلة (797) من حديث ابن عمر رضي الله عنهما",
+        "en": "Sahih Muslim (2712), Ahmad (5498), An-Nasa'i in 'Amal al-Yawm wal-Laylah (797)"
+      },
+      "virtue": {
+        "ar": "توحيد خالص للرب في الخلق والإماتة والإحياء، وسؤال جامع للعافية في الدارين.",
+        "en": "Pure devotion to Allah as Creator and Taker of souls, combined with a comprehensive supplication for well-being in both worlds."
+      }
+    },
+    {
+      "id": 1086,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ.",
+      "transliteration": "Allahumma qini 'adhabaka yawma tab'athu 'ibadak.",
+      "meaning": {
+        "en": "O Allah, protect me from Your torment on the Day You resurrect Your servants."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5045)، والترمذي (3398) وقال: حسن صحيح، وأحمد (18660 و26458)، والبخاري في الأدب المفرد (1215)، وصححه ابن حجر والألباني، وأورده ابن تيمية في الكلم الطيب وابن القيم في الوابل الصيب",
+        "en": "Abu Dawud (5045), At-Tirmidhi (3398 - Hasan Sahih), Ahmad (18660, 26458), Al-Adab al-Mufrad (1215), Ibn Taymiyyah & Ibn al-Qayyim"
+      },
+      "virtue": {
+        "ar": "كان النبي ﷺ إذا أراد أن يرقد وضع يده اليمنى تحت خدّه الأيمن ثم قالها؛ لتذكّر البعث الأكبر عند النوم الأصغر وسؤال الله الوقاية من عذابه.",
+        "en": "When lying down to sleep, the Prophet ﷺ placed his right hand under his right cheek and said this, remembering the Great Resurrection and asking protection from its torment."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: صحّ أصل الذكر من حديث البراء وحذيفة وحفصة رضي الله عنهم دون تقييد بعدد في أصح الطرق، وجاء لفظ «ثلاثَ مِرارٍ» في بعض طرق حديث حفصة، والأمر في تكراره واسع.",
+        "en": "Verification note: Authentically established once in the strongest chains from Al-Bara' and Hudhayfah, while mentioning 'three times' appears in some chains from Hafsah."
+      }
+    },
+    {
+      "id": 1087,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا.",
+      "transliteration": "Bismikallahumma amutu wa ahya.",
+      "meaning": {
+        "en": "In Your name, O Allah, I die and I live."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (6312 و6324 و7394) ومسلم (2711)",
+        "en": "Sahih al-Bukhari (6312, 6324, 7394) & Sahih Muslim (2711)"
+      },
+      "virtue": {
+        "ar": "افتقار العبد إلى الله وتفويض روحه إليه عند قبضها في المنام وردّها في اليقظة، وثبت أيضاً في البخاري (7394) بلفظ: «اللَّهُمَّ بِاسْمِكَ أَحْيَا وَأَمُوتُ».",
+        "en": "Affirming complete dependence on Allah when the soul is taken in sleep and returned upon waking; also authentic in Al-Bukhari (7394) as: 'Allahumma bismika ahya wa amut.'"
+      }
+    },
+    {
+      "id": 1088,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَكَفَانَا وَآوَانَا، فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ.",
+      "transliteration": "Alhamdulillahil-ladhi at'amana wa saqana, wa kafana wa awana, fakam mimman la kafiya lahu wa la mu'wi.",
+      "meaning": {
+        "en": "All praise is for Allah Who fed us and gave us drink, and Who sufficed us and sheltered us; for how many there are who have none to suffice them and none to shelter them."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2715)، وأبو داود (5053)، والترمذي (3396) من حديث أنس رضي الله عنه",
+        "en": "Sahih Muslim (2715), Abu Dawud (5053), At-Tirmidhi (3396)"
+      },
+      "virtue": {
+        "ar": "استشعار نعم الله الظاهرة من المطعم والمشرب والكفاية والمأوى قبل المنام وشكره عليها.",
+        "en": "Recognizing and thanking Allah for His manifest blessings of food, drink, sufficiency, and shelter before sleeping."
+      }
+    },
+    {
+      "id": 1089,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "الْحَمْدُ لِلَّهِ الَّذِي كَفَانِي وَآوَانِي، وَأَطْعَمَنِي وَسَقَانِي، وَالَّذِي مَنَّ عَلَيَّ فَأَفْضَلَ، وَالَّذِي أَعْطَانِي فَأَجْزَلَ، الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ، اللَّهُمَّ رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، وَإِلَهَ كُلِّ شَيْءٍ، أَعُوذُ بِكَ مِنَ النَّارِ.",
+      "transliteration": "Alhamdulillahil-ladhi kafani wa awani, wa at'amani wa saqani, walladhi manna 'alayya fa-afdal, walladhi a'tani fa-ajzal, alhamdulillahi 'ala kulli hal, Allahumma Rabba kulli shay'in wa malikah, wa Ilaha kulli shay', a'udhu bika minan-nar.",
+      "meaning": {
+        "en": "All praise is for Allah Who sufficed me and sheltered me, and fed me and gave me drink, Who bestowed favors upon me graciously, and Who gave to me abundantly. All praise is for Allah in every circumstance. O Allah, Lord and Sovereign of all things, and God of all things, I seek refuge in You from the Fire."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5058)، وأحمد (5983)، وابن حبان (5538)، والنسائي في عمل اليوم والليلة (806)، وصححه الحاكم والألباني والأرناؤوط",
+        "en": "Abu Dawud (5058), Ahmad (5983), Ibn Hibban (5538), An-Nasa'i in 'Amal al-Yawm wal-Laylah (806) (Sahih)"
+      },
+      "virtue": {
+        "ar": "ثناء جامع على الله بجميل نعمه وسابغ عطائه عند أخذ المضجع، مع الاستعاذة به من النار؛ وجاء نحوه مختصراً عند الحاكم (2027) بلفظ: «فقد حمد الله بجميع محامد الخلق كلهم».",
+        "en": "Comprehensive praise of Allah for His abundant favors upon going to bed coupled with seeking refuge from the Fire; a similar wording in Al-Hakim (2027) equals praising Allah with all praises of creation."
+      }
+    },
+    {
+      "id": 1090,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
+      "transliteration": "Allahumma 'Alimal-ghaybi wash-shahadah, Fatiras-samawati wal-ard, Rabba kulli shay'in wa malikah, ash-hadu an la ilaha illa Ant, a'udhu bika min sharri nafsi, wa min sharrish-shaytani wa shirkih, wa an aqtarifa 'ala nafsi su'an aw ajurrahu ila muslim.",
+      "meaning": {
+        "en": "O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped except You. I seek refuge in You from the evil of my own soul and from the evil of Satan and his polytheism, and from bringing evil upon myself or dragging it upon any Muslim."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5067)، والترمذي (3392)، وأحمد (51)، والبخاري في الأدب المفرد (1202)، وصححه الألباني، وأورده ابن تيمية في الكلم الطيب",
+        "en": "Abu Dawud (5067), At-Tirmidhi (3392), Ahmad (51), Al-Adab al-Mufrad (1202) (Sahih), Ibn Taymiyyah in Al-Kalim al-Tayyib"
+      },
+      "virtue": {
+        "ar": "علّمه النبي ﷺ لأبي بكر الصديق رضي الله عنه ليقوله إذا أصبح وإذا أمسى «وَإِذَا أَخَذْتَ مَضْجَعَكَ».",
+        "en": "Taught by the Prophet ﷺ to Abu Bakr as-Siddiq (may Allah be pleased with him) to be said morning, evening, and upon lying down to sleep."
+      }
+    },
+    {
+      "id": 1091,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَرَبَّ الْأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ، وَأَغْنِنَا مِنَ الْفَقْرِ.",
+      "transliteration": "Allahumma Rabbas-samawati wa Rabbal-ardi wa Rabbal-'Arshil-'Adhim, Rabbana wa Rabba kulli shay', Faliqal-habbi wan-nawa, wa Munzilat-Tawrati wal-Injili wal-Furqan, a'udhu bika min sharri kulli shay'in Anta akhidhun bi-nasiyatih. Allahumma Antal-Awwalu fa-laysa qablaka shay', wa Antal-Akhiru fa-laysa ba'daka shay', wa Antadh-Dhahiru fa-laysa fawqaka shay', wa Antal-Batinu fa-laysa dunaka shay', iqdi 'annad-dayna wa aghnina minal-faqr.",
+      "meaning": {
+        "en": "O Allah, Lord of the heavens, Lord of the earth, and Lord of the Great Throne, our Lord and Lord of all things, Splitter of the seed and the date-stone, Revealer of the Torah, the Gospel, and the Criterion (Quran), I seek refuge in You from the evil of every thing whose forelock You hold. O Allah, You are the First so there is nothing before You, You are the Last so there is nothing after You, You are the Manifest so there is nothing above You, and You are the Hidden so there is nothing closer than You; settle our debt and enrich us from poverty."
+      },
+      "source": {
+        "ar": "رواه مسلم في صحيحه (2713)، وأبو داود (5051)، والترمذي (3400)، وابن ماجه (3873)",
+        "en": "Sahih Muslim (2713), Abu Dawud (5051), At-Tirmidhi (3400), Ibn Majah (3873)"
+      },
+      "virtue": {
+        "ar": "توسّل عظيم بتوحيد الربوبية وأسماء الإحاطة الأربعة (الأول والآخر والظاهر والباطن) للحفظ من كل شر وقضاء الديون ودفع الفقر.",
+        "en": "Supplicating through Allah's Lordship and His four all-encompassing Names for protection from all evil, settling debts, and relief from poverty."
+      }
+    },
+    {
+      "id": 1092,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ إِنِّي أَعُوذُ بِوَجْهِكَ الْكَرِيمِ، وَكَلِمَاتِكَ التَّامَّةِ، مِنْ شَرِّ مَا أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ تَكْشِفُ الْمَغْرَمَ وَالْمَأْثَمَ، اللَّهُمَّ لَا يُهْزَمُ جُنْدُكَ، وَلَا يُخْلَفُ وَعْدُكَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ، سُبْحَانَكَ وَبِحَمْدِكَ.",
+      "transliteration": "Allahumma inni a'udhu bi-wajhikal-karim, wa kalimatikat-tammah, min sharri ma Anta akhidhun bi-nasiyatih. Allahumma Anta takshiful-maghrama wal-ma'tham. Allahumma la yuhzamu junduk, wa la yukhlafu wa'duk, wa la yanfa'u dhal-jaddi minkal-jadd, Subhanaka wa bi-hamdik.",
+      "meaning": {
+        "en": "O Allah, I seek refuge in Your Noble Face and Your perfect words from the evil of whatever You hold by its forelock. O Allah, You remove debt and sin. O Allah, Your army is never defeated, Your promise is never broken, and no possessor of wealth or status can benefit from his status against You. Glory and praise be to You."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5052)، والنسائي في عمل اليوم والليلة (796) والسنن الكبرى (10602)، وصححه النووي وابن حجر",
+        "en": "Abu Dawud (5052), An-Nasa'i in 'Amal al-Yawm wal-Laylah (796) & Al-Kubra (10602) (Sahih per An-Nawawi & Ibn Hajar)"
+      },
+      "virtue": {
+        "ar": "كان النبي ﷺ يقوله عند مضجعه؛ لدفع الديون (المغرم) والذنوب (المأثم) وشر كل مخلوق.",
+        "en": "Recited by the Prophet ﷺ upon going to bed to ward off debt, sin, and the evil of every creature."
+      }
+    },
+    {
+      "id": 1093,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "بِسْمِ اللَّهِ وَضَعْتُ جَنْبِي، اللَّهُمَّ اغْفِرْ لِي ذَنْبِي، وَأَخْسِئْ شَيْطَانِي، وَفُكَّ رِهَانِي، وَاجْعَلْنِي فِي النَّدِيِّ الْأَعْلَى.",
+      "transliteration": "Bismillahi wada'tu janbi, Allahummaghfir li dhanbi, wa akhsi' shaytani, wa fukka rihani, waj'alni fin-nadiyyil-a'la.",
+      "meaning": {
+        "en": "In the name of Allah I lie down. O Allah, forgive my sin, drive away and humiliate my devil, free me from my pledges (obligations), and place me in the Highest Assembly."
+      },
+      "source": {
+        "ar": "رواه أبو داود (5054)، وأحمد (23210)، وحسّنه النووي وابن حجر وصححه الألباني في صحيح أبي داود",
+        "en": "Abu Dawud (5054), Ahmad (23210) (graded Hasan by An-Nawawi & Ibn Hajar; Sahih per Al-Albani)"
+      },
+      "virtue": {
+        "ar": "جمع عظيم بين غفران الذنب، وطرد الشيطان وإذلاله، وتخليص النفس من حقوق الله والعباد، ومرافقة الملأ الأعلى.",
+        "en": "A comprehensive supplication combining forgiveness of sins, repelling Satan, liberation from obligations, and companionship of the Highest Assembly."
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: حُذفت جملة «وثقّل ميزاني» التي كانت مدرجة في النص السابق لأنها ليست في رواية أبي داود الصحيحة، بل جاءت في رواية الطبراني والحاكم بإسناد ضعيف كما حققه ابن حجر في نتائج الأفكار (3/100) والألباني.",
+        "en": "Verification note: The phrase 'wa thaqqil mizani' (and make my scale heavy) was removed to adhere strictly to the authentic wording in Sunan Abi Dawud (5054), as the addition in Al-Hakim has a weak chain per Ibn Hajar and Al-Albani."
+      }
+    },
+    {
+      "id": 1094,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ.",
+      "transliteration": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in qadir, wa la hawla wa la quwwata illa billah, Subhanallah, walhamdulillah, wa la ilaha illallah, wallahu Akbar.",
+      "meaning": {
+        "en": "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent. There is no might nor power except with Allah; glory be to Allah, all praise is for Allah, none has the right to be worshipped except Allah, and Allah is the Greatest."
+      },
+      "source": {
+        "ar": "رواه ابن حبان في صحيحه (5528)، والنسائي في عمل اليوم والليلة (828) والسنن الكبرى (10628)، وصححه الألباني في السلسلة الصحيحة (3414)",
+        "en": "Sahih Ibn Hibban (5528), An-Nasa'i in 'Amal al-Yawm wal-Laylah (828) & Al-Kubra (10628) (As-Sahihah 3414)"
+      },
+      "virtue": {
+        "ar": "مَن قالها حين يأوي إلى فراشه غُفرت له ذنوبه (أو خطاياه) وإن كانت مثل زبد البحر.",
+        "en": "Whoever says it upon going to bed will have his sins forgiven even if they were like the foam of the sea."
+      }
+    },
+    {
+      "id": 1095,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "repeated",
+      "count": 33,
+      "arabic_text": "سُبْحَانَ اللَّهِ.",
+      "transliteration": "Subhanallah.",
+      "meaning": {
+        "en": "Glory be to Allah."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (3705 و6318) ومسلم (2727)، وذكره ابن تيمية في الكلم الطيب وابن القيم في الوابل الصيب",
+        "en": "Sahih al-Bukhari (3705, 6318) & Sahih Muslim (2727), Ibn Taymiyyah & Ibn al-Qayyim in Al-Wabil al-Sayyib"
+      },
+      "virtue": {
+        "ar": "مع التحميد (33) والتكبير (34) عند أخذ المضجع هي خير من خادم، تقوّي البدن وتذهب الإعياء.",
+        "en": "Together with Alhamdulillah (33) and Allahu Akbar (34) upon going to bed, it is better than a servant, strengthening the body and removing fatigue."
+      }
+    },
+    {
+      "id": 1096,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "repeated",
+      "count": 33,
+      "arabic_text": "الْحَمْدُ لِلَّهِ.",
+      "transliteration": "Alhamdulillah.",
+      "meaning": {
+        "en": "All praise is for Allah."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (3705 و6318) ومسلم (2727)، وذكره ابن تيمية في الكلم الطيب وابن القيم في الوابل الصيب",
+        "en": "Sahih al-Bukhari (3705, 6318) & Sahih Muslim (2727), Ibn Taymiyyah & Ibn al-Qayyim in Al-Wabil al-Sayyib"
+      },
+      "virtue": {
+        "ar": "مع التسبيح (33) والتكبير (34) عند أخذ المضجع هي خير من خادم، تقوّي البدن وتذهب الإعياء.",
+        "en": "Together with Subhanallah (33) and Allahu Akbar (34) upon going to bed, it is better than a servant, strengthening the body and removing fatigue."
+      }
+    },
+    {
+      "id": 1097,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "repeated",
+      "count": 34,
+      "arabic_text": "اللَّهُ أَكْبَرُ.",
+      "transliteration": "Allahu Akbar.",
+      "meaning": {
+        "en": "Allah is the Greatest."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (3705 و6318) ومسلم (2727)، وذكره ابن تيمية في الكلم الطيب وابن القيم في الوابل الصيب",
+        "en": "Sahih al-Bukhari (3705, 6318) & Sahih Muslim (2727), Ibn Taymiyyah & Ibn al-Qayyim in Al-Wabil al-Sayyib"
+      },
+      "virtue": {
+        "ar": "نقل ابن القيم في الوابل الصيب عن شيخ الإسلام ابن تيمية قوله: «بَلَغَنَا أَنَّ مَنْ حَافَظَ عَلَى هَذِهِ الْكَلِمَاتِ لَمْ يَأْخُذْهُ إِعْيَاءٌ فِيمَا يُعَانِيهِ مِنْ شُغْلٍ وَغَيْرِهِ».",
+        "en": "Quoted by Ibn al-Qayyim from Ibn Taymiyyah in Al-Wabil al-Sayyib: 'It reached us that whoever maintains these words will not be overcome by fatigue in his daily work and tasks.'"
+      }
+    },
+    {
+      "id": 1098,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ.",
+      "transliteration": "Allahumma aslamtu nafsi ilayk, wa wajjahtu wajhi ilayk, wa fawwadtu amri ilayk, wa alja'tu dhahri ilayk, raghbatan wa rahbatan ilayk, la malja'a wa la manja minka illa ilayk, amantu bi-Kitabikal-ladhi anzalt, wa bi-Nabiyyikal-ladhi arsalt.",
+      "meaning": {
+        "en": "O Allah, I have submitted my soul to You, turned my face toward You, entrusted my affair to You, and relied completely upon You out of hope and fear of You. There is no refuge nor escape from You except to You. I believe in Your Book which You revealed and in Your Prophet whom You sent."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (247 و6311) ومسلم (2710) من حديث البراء بن عازب رضي الله عنهما",
+        "en": "Sahih al-Bukhari (247, 6311) & Sahih Muslim (2710)"
+      },
+      "virtue": {
+        "ar": "ختام أذكار النوم؛ أمر النبي ﷺ بالنوم على طهارة ثم على الشق الأيمن وأن يجعلهنّ آخر ما يقول، وقال: «فَإِنْ مُتَّ مِنْ لَيْلَتِكَ فَأَنْتَ عَلَى الْفِطْرَةِ، وَإِنْ أَصْبَحْتَ أَصَبْتَ خَيْرًا».",
+        "en": "The final supplication before sleeping (said after performing Wudu and lying on the right side); the Prophet ﷺ said: 'If you die that night, you die upon the Fitrah, and if you wake up, you will attain good.'"
+      }
+    },
+    {
+      "id": 1099,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "hasan",
+      "authenticity": {
+        "ar": "حسن",
+        "en": "Hasan"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ.",
+      "transliteration": "A'udhu bi-kalimatillahit-tammati min ghadabihi wa 'iqabihi wa sharri 'ibadih, wa min hamazatish-shayatini wa an yahdurun.",
+      "meaning": {
+        "en": "I seek refuge in the perfect words of Allah from His anger and punishment, from the evil of His servants, and from the incitements of devils and their presence."
+      },
+      "source": {
+        "ar": "رواه أبو داود (3893)، والترمذي (3528)، وأحمد (6696)، وحسّنه الترمذي والألباني، وأورده ابن تيمية في الكلم الطيب وابن القيم في زاد المعاد",
+        "en": "Abu Dawud (3893), At-Tirmidhi (3528 - Hasan), Ahmad (6696), Ibn Taymiyyah in Al-Kalim al-Tayyib & Ibn al-Qayyim in Zad al-Ma'ad"
+      },
+      "virtue": {
+        "ar": "يُقال عند الفزع والخوف في النوم؛ قال ﷺ: «فَإِنَّهَا لَنْ تَضُرَّهُ».",
+        "en": "Recited when experiencing panic or fright during sleep; the Prophet ﷺ said: 'Nothing will harm him.'"
+      },
+      "note": {
+        "ar": "تنبيه تحقيقي: أصل هذه الاستعاذة حسن لشواهده، وثبت نهي عبد الله بن عمرو رضي الله عنهما عن كتابتها وتعليقها تميمةً في العنق كما نبّه عليه أئمة السلف؛ لأن التمائم منهي عنها وإن كانت من القرآن أو الذكر على الصحيح.",
+        "en": "Verification note: This supplication is recited verbally upon fright in sleep; writing and hanging it as an amulet is prohibited according to the sound position of the Salaf."
+      }
+    },
+    {
+      "id": 1100,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "صحيح",
+        "en": "Sahih"
+      },
+      "frequency_code": "once",
+      "count": 1,
+      "arabic_text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ وَلَا فَاجِرٌ، مِنْ شَرِّ مَا خَلَقَ، وَذَرَأَ وَبَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الْأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقًا يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ.",
+      "transliteration": "A'udhu bi-kalimatillahit-tammatil-lati la yujawizuhunna barrun wa la fajir, min sharri ma khalaqa wa dhara'a wa bara', wa min sharri ma yanzilu minas-sama'i wa min sharri ma ya'ruju fiha, wa min sharri ma dhara'a fil-ardi wa min sharri ma yakhruju minha, wa min sharri fitanil-layli wan-nahar, wa min sharri kulli tariqin illa tariqan yatruqu bi-khayrin Ya Rahman.",
+      "meaning": {
+        "en": "I seek refuge in the perfect words of Allah, which neither the righteous nor the wicked can overstep, from the evil of what He created, multiplied, and originated; from the evil of what descends from the sky and what ascends to it; from the evil of what He scattered in the earth and what emerges from it; from the evil of the trials of night and day; and from the evil of every night-visitor except one who comes with good, O Most Merciful."
+      },
+      "source": {
+        "ar": "رواه أحمد (15460)، والنسائي في عمل اليوم والليلة (957) والسنن الكبرى (10818)، ومالك في الموطأ مرسلاً، وصححه ابن القيم في زاد المعاد والألباني في الصحيحة (840 و2995)",
+        "en": "Musnad Ahmad (15460), An-Nasa'i in 'Amal al-Yawm wal-Laylah (957) & Al-Kubra (10818), graded Sahih by Ibn al-Qayyim & Al-Albani (As-Sahihah 840, 2995)"
+      },
+      "virtue": {
+        "ar": "علّمها جبريل عليه السلام للنبي ﷺ حين تحدّرت عليه الشياطين فطفئت نارهم وهزمهم الله.",
+        "en": "Taught by Jibril (peace be upon him) to the Prophet ﷺ when devils descended toward him, extinguishing their fire and repelling them."
+      }
+    },
+    {
+      "id": 1101,
+      "category_id": 1,
+      "sub_category_id": 104,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "repeated",
+      "count": 3,
+      "arabic_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ، وَمِنْ شَرِّ مَا رَأَيْتُ.",
+      "transliteration": "A'udhu billahi minash-shaytanir-rajim, wa min sharri ma ra'ayt.",
+      "meaning": {
+        "en": "I seek refuge in Allah from the accursed Satan, and from the evil of what I saw."
+      },
+      "source": {
+        "ar": "متفق عليه؛ رواه البخاري (3292 و6985 و7044) ومسلم (2261 و2262 و2263)",
+        "en": "Sahih al-Bukhari (3292, 6985, 7044) & Sahih Muslim (2261, 2262, 2263)"
+      },
+      "virtue": {
+        "ar": "الهدي النبوي عند رؤية ما يكره في المنام: ينفث عن يساره ثلاثاً، ويستعيذ بالله من الشيطان ومن شر ما رأى ثلاثاً، ويتحوّل عن جنبه الذي كان عليه، ولا يُحدّث بها أحداً، ويقوم فيتوضأ ويصلي إن شاء؛ قال ﷺ: «فَإِنَّهَا لَنْ تَضُرَّهُ». أما الرؤيا الصالحة فمن الله، فيحمد الله عليها ولا يُحدّث بها إلا مَن يحب.",
+        "en": "Prophetic guidance upon seeing a bad dream: spit/blow lightly to the left three times, seek refuge in Allah from Satan and from the evil of what was seen three times, turn over to the other side, tell no one about it, and optionally rise to perform Wudu and pray; the Prophet ﷺ said: 'Then it will not harm him.' As for a good dream, it is from Allah, so praise Him and share it only with loved ones."
+      }
+    },
+    {
+      "category_id": 1,
+      "sub_category_id": 101,
+      "authenticity_code": "sahih",
+      "authenticity": {
+        "ar": "متفق عليه",
+        "en": "Agreed Upon"
+      },
+      "frequency_code": "none",
+      "count": 0,
+      "arabic_text": "غسل اليدين ثلاثاً قبل إدخالهما في الإناء والاستنثار ثلاثاً عند الاستيقاظ من النوم.",
+      "transliteration": "",
+      "meaning": {
+        "ar": "سنة عملية مرتبطة بالاستيقاظ من النوم قبل الوضوء.",
+        "en": "Wash hands three times before dipping them into a vessel and blow out the nose three times upon waking."
+      },
+      "source": {
+        "ar": "متفق عليه: صحيح البخاري (162، 3295) وصحيح مسلم (278، 238)",
+        "en": "Agreed upon: Sahih al-Bukhari (162, 3295) & Sahih Muslim (278, 238)"
+      },
+      "virtue": {
+        "ar": "فإن أحدكم لا يدري أين باتت يده، وإن الشيطان يبيت على خيشومه.",
+        "en": "None of you knows where his hand spent the night, and Satan spends the night on the upper interior of the nose."
+      },
+      "id": 1102
+    }
+  ]
+}
